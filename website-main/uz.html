@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Okuhara laboratoriyasi | Inson va sunʼiy intellekt hamkorligi, muzokara va konsensus (Mie universiteti)</title>
+  <meta name="description" content="Mie universiteti Muhandislik oliy maktabi Okuhara laboratoriyasi. Avtomatlashtirilgan muzokara, koʻp agentli tizimlar, LLM asosidagi qaror qabul qilishni qoʻllab-quvvatlash va inson-AI hamkorligi. Biz xalqaro magistratura va doktorantura talabalarini kutib olamiz. Davlat va tashqi stipendiyalar qoʻllab-quvvatlanadi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600&family=Noto+Sans+Myanmar:wght@400;600&family=Noto+Sans+KR:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Khmer:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #12304f;
+      --blue: #1f6fb2;
+      --light-blue: #eef6ff;
+      --gray: #f5f7fa;
+      --text: #1d2733;
+      --muted: #65758b;
+      --border: #d8e0ea;
+      --white: #ffffff;
+      --accent: #d79a2b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      line-height: 1.75;
+      background: var(--white);
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+    /* Header */
+    .site-header { position: sticky; top: 0; z-index: 60; background: rgba(255,255,255,0.94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
+    .header-inner { max-width: 1080px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .logo { font-weight: 700; color: var(--navy); letter-spacing: 0.01em; line-height: 1.2; }
+    .logo span { display: block; font-size: 12px; font-weight: 500; color: var(--muted); }
+    .nav { display: flex; gap: 18px; font-size: 14px; color: var(--navy); align-items: center; }
+    .nav a { padding: 6px 0; }
+    .nav .contact-link { background: var(--navy); color: var(--white); padding: 8px 14px; border-radius: 999px; }
+
+    /* Language dropdown */
+    .lang { position: relative; }
+    .lang-btn {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: var(--white); color: var(--navy);
+      border: 1px solid var(--border); border-radius: 999px;
+      padding: 7px 13px; font-size: 14px; font-weight: 600; cursor: pointer;
+      font-family: "Noto Sans Thai", "Noto Sans Myanmar", "Noto Sans KR", "Noto Sans Devanagari", "Noto Sans Khmer", inherit;
+    }
+    .lang-btn:hover { border-color: var(--blue); }
+    .lang-btn .globe { width: 16px; height: 16px; }
+    .lang-btn .chev { width: 10px; height: 10px; transition: transform 0.2s; }
+    .lang[aria-expanded="true"] .chev { transform: rotate(180deg); }
+    .lang-menu {
+      position: absolute; right: 0; top: calc(100% + 8px);
+      min-width: 320px; max-height: 70vh; overflow-y: auto; background: var(--white);
+      border: 1px solid var(--border); border-radius: 14px;
+      box-shadow: 0 18px 44px rgba(18,48,79,0.16);
+      padding: 6px; display: none; list-style: none; margin: 0;
+    }
+    .lang[aria-expanded="true"] .lang-menu { display: grid; grid-template-columns: repeat(2, minmax(150px, 1fr)); gap: 2px; }
+    .lang-menu a {
+      display: block; padding: 9px 12px; border-radius: 9px; font-size: 15px;
+      color: var(--text); font-family: "Noto Sans Thai", "Noto Sans Myanmar", "Noto Sans KR", "Noto Sans Devanagari", "Noto Sans Khmer", inherit;
+    }
+    .lang-menu a:hover { background: var(--light-blue); color: var(--navy); }
+    .lang-menu a[aria-current="true"] { font-weight: 700; color: var(--navy); background: var(--gray); }
+
+    /* Hero */
+    .hero { background: linear-gradient(135deg, #f7fbff 0%, #ffffff 50%, #eef6ff 100%); border-bottom: 1px solid var(--border); }
+    .hero-card { background: var(--white); border: 1px solid var(--border); border-radius: 28px; padding: 18px; box-shadow: 0 24px 60px rgba(18,48,79,0.12); }
+    .profile-photo { border-radius: 22px; overflow: hidden; aspect-ratio: 4 / 5; background: #e7edf5; }
+    .profile-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 38% 6%; }
+    .photo-caption { padding: 14px 6px 2px; font-size: 14px; color: var(--muted); margin: 0; }
+    .hero-inner { max-width: 1080px; margin: 0 auto; padding: 48px 24px 54px; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: start; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; color: var(--blue); background: var(--light-blue); font-weight: 700; font-size: 13px; padding: 7px 13px; border-radius: 999px; margin-bottom: 16px; letter-spacing: 0.02em; }
+    .hero h1 { font-size: clamp(28px, 4vw, 44px); line-height: 1.22; margin: 0 0 18px; color: var(--navy); letter-spacing: -0.02em; max-width: 18ch; }
+    .hero-lead { font-size: 18px; color: #34455b; margin: 0 0 22px; max-width: 60ch; }
+    .hero-name { font-size: 16px; color: var(--navy); font-weight: 700; margin: 0; }
+    .hero-affil { font-size: 14px; color: var(--muted); margin: 4px 0 26px; max-width: 56ch; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 10px 18px; border-radius: 999px; font-weight: 700; border: 1px solid transparent; font-size: 15px; cursor: pointer; }
+    .button.primary { background: var(--navy); color: var(--white); }
+    .button.secondary { background: var(--white); color: var(--navy); border-color: var(--border); }
+    .keyword-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+    .tag { font-size: 13px; color: var(--navy); background: var(--white); border: 1px solid var(--border); border-radius: 999px; padding: 5px 11px; }
+
+    /* Sections */
+    section { padding: 56px 0; }
+    .gray-section { background: var(--gray); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    h2 { font-size: clamp(22px, 2.6vw, 30px); color: var(--navy); margin: 0 0 8px; letter-spacing: -0.01em; }
+    .section-intro { color: var(--muted); margin: 0 0 28px; max-width: 64ch; }
+
+    /* Highlighted admissions block */
+    .admit { background: var(--navy); color: #eaf2fb; border-radius: 24px; padding: 36px; }
+    .admit h2 { color: var(--white); }
+    .admit p { color: #cfe0f3; max-width: 62ch; }
+    .admit .button.primary { background: var(--white); color: var(--navy); margin-top: 8px; }
+    .fund-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 22px 0 26px; }
+    .fund-card { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.18); border-radius: 16px; padding: 18px; }
+    .fund-card h3 { margin: 0 0 6px; font-size: 16px; color: var(--white); }
+    .fund-card p { margin: 0; font-size: 14px; color: #c3d6ec; }
+    .admit-notes { display: grid; gap: 12px; margin: 18px 0 22px; }
+    .admit-notes p { margin: 0; font-size: 15px; color: #cfe0f3; max-width: 64ch; }
+    .admit-notes strong { color: var(--white); }
+    .tutor-note { font-size: 14px; color: #b9cde6; margin: 4px 0 22px; max-width: 64ch; }
+
+    /* Students we welcome */
+    .welcome-list { list-style: none; margin: 0 0 4px; padding: 0; display: grid; gap: 12px; }
+    .welcome-list li { position: relative; padding-left: 30px; color: #3a4a5e; font-size: 15px; max-width: 70ch; }
+    .welcome-list li::before { content: ""; position: absolute; left: 0; top: 3px; width: 18px; height: 18px; border-radius: 50%; background: var(--blue); }
+    .welcome-list li::after { content: ""; position: absolute; left: 6px; top: 8px; width: 6px; height: 3px; border-left: 2px solid #fff; border-bottom: 2px solid #fff; transform: rotate(-45deg); }
+
+    /* Research cards */
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+    .card { border: 1px solid var(--border); border-radius: 18px; padding: 22px; background: var(--white); }
+    .card h3 { margin: 0 0 8px; font-size: 17px; color: var(--navy); }
+    .card p { margin: 0; font-size: 15px; color: #3a4a5e; }
+    .apply-note { margin-top: 22px; color: var(--muted); font-size: 15px; }
+
+    /* About */
+    .about-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 40px; align-items: start; }
+    .about-photo { border: 1px solid var(--border); border-radius: 20px; overflow: hidden; aspect-ratio: 4/5; background: #e7edf5; }
+    .about-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 38% 6%; }
+    .about p { margin: 0 0 14px; }
+    .about-text { max-width: 74ch; }
+    .collab { font-size: 15px; color: #3a4a5e; }
+
+    /* Contact */
+    .contact-box { border: 1px solid var(--border); border-radius: 20px; padding: 30px; background: var(--white); }
+    .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px 28px; margin: 18px 0 22px; }
+    .contact-grid dt { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 3px; }
+    .contact-grid dd { margin: 0; font-size: 15px; }
+
+    /* Links / footer */
+    .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .link-card { border: 1px solid var(--border); border-radius: 16px; padding: 18px; display: block; }
+    .link-card:hover { border-color: var(--blue); }
+    .link-card strong { color: var(--navy); display: block; margin-bottom: 4px; }
+    .link-card span { color: var(--muted); font-size: 14px; }
+    footer { background: var(--navy); color: #cfe0f3; padding: 30px 0; font-size: 14px; }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; }
+
+    @media (max-width: 760px) {
+      .nav { display: none; }
+      .about-grid { grid-template-columns: 1fr; }
+      .admit { padding: 26px; }
+      .hero-inner { grid-template-columns: 1fr; gap: 24px; }
+      .hero-card { order: -1; }
+    }
+    :focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: 6px; }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  
+    .mt-bar { background:#fff7e6; border-bottom:1px solid #f0e0bf; color:#6b5526; font-size:13px; padding:8px 24px; text-align:center; font-family:"Noto Sans Thai","Noto Sans Myanmar", "Noto Sans KR", "Noto Sans Devanagari", "Noto Sans Khmer", inherit; }
+    .mt-bar a { color:var(--blue); font-weight:700; }
+
+    .talk-aud { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
+    .past-h3 { font-size: 16px; color: var(--navy); margin: 30px 0 10px; }
+    .past-list { list-style: none; margin: 0; padding: 0; }
+    .past-list li { padding: 12px 0; border-top: 1px solid var(--border); font-size: 15px; color: #3a4a5e; }
+    .past-date { display: inline-block; min-width: 58px; font-weight: 700; color: var(--navy); margin-right: 8px; }
+    .pdf-link { color: var(--blue); font-weight: 700; white-space: nowrap; }
+    .photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .photo-fig { margin: 0; border: 1px solid var(--border); border-radius: 16px; overflow: hidden; background: var(--white); }
+    .photo-fig img { width: 100%; height: 240px; object-fit: cover; }
+    .photo-fig figcaption { padding: 12px 16px; font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="uz.html">Okuhara Laboratory<span>Mie universiteti, Muhandislik oliy maktabi</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#about">Laboratoriya</a>
+        <a href="#research">Tadqiqot</a>
+        <a href="#talks">Maʼruzalar</a>
+        <a href="#welcome">Talabalar</a>
+        <a href="#admissions">Qabul</a>
+        <a href="achievement-uz.html">Nashrlar</a>
+        <a class="contact-link" href="#contact">Aloqa</a>
+<div class="lang" id="lang" aria-expanded="false">
+          <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="Language">
+            <svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 2.5 15.5 0 18M12 3c-2.5 2.5-2.5 15.5 0 18"/></svg>
+            <span id="langCurrent">Oʻzbekcha</span>
+            <svg class="chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg>
+          </button>
+          <ul class="lang-menu" role="menu" aria-label="Languages">
+            <li role="none"><a role="menuitem" href="index.html" lang="ja" data-lang="ja">日本語</a></li>
+            <li role="none"><a role="menuitem" href="en.html" lang="en" data-lang="en">English</a></li>
+            <li role="none"><a role="menuitem" href="zh.html" lang="zh" data-lang="zh">简体中文</a></li>
+            <li role="none"><a role="menuitem" href="zh-tw.html" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></li>
+            <li role="none"><a role="menuitem" href="vi.html" lang="vi" data-lang="vi">Tiếng Việt</a></li>
+            <li role="none"><a role="menuitem" href="ko.html" lang="ko" data-lang="ko">한국어</a></li>
+            <li role="none"><a role="menuitem" href="id.html" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+            <li role="none"><a role="menuitem" href="my.html" lang="my" data-lang="my">မြန်မာဘာသာ</a></li>
+            <li role="none"><a role="menuitem" href="th.html" lang="th" data-lang="th">ไทย</a></li>
+            <li role="none"><a role="menuitem" href="mn.html" lang="mn" data-lang="mn">Монгол</a></li>
+            <li role="none"><a role="menuitem" href="ru.html" lang="ru" data-lang="ru">Русский</a></li>
+            <li role="none"><a role="menuitem" href="uz.html" lang="uz" data-lang="uz" aria-current="true">Oʻzbekcha</a></li>
+            <li role="none"><a role="menuitem" href="es.html" lang="es" data-lang="es">Español</a></li>
+            <li role="none"><a role="menuitem" href="fr.html" lang="fr" data-lang="fr">Français</a></li>
+            <li role="none"><a role="menuitem" href="ne.html" lang="ne" data-lang="ne">नेपाली</a></li>
+            <li role="none"><a role="menuitem" href="km.html" lang="km" data-lang="km">ភាសាខ្មែរ</a></li>
+          </ul>
+        </div>
+      </nav>
+      <div class="lang" id="langMobile" aria-expanded="false" style="display:none;">
+        <button class="lang-btn" aria-haspopup="true" aria-expanded="false" aria-label="Language">
+          <svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 2.5 15.5 0 18M12 3c-2.5 2.5-2.5 15.5 0 18"/></svg>
+          <span>Oʻzbekcha</span>
+          <svg class="chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg>
+        </button>
+        <ul class="lang-menu" role="menu" aria-label="Languages">
+            <li role="none"><a role="menuitem" href="index.html" lang="ja" data-lang="ja">日本語</a></li>
+            <li role="none"><a role="menuitem" href="en.html" lang="en" data-lang="en">English</a></li>
+            <li role="none"><a role="menuitem" href="zh.html" lang="zh" data-lang="zh">简体中文</a></li>
+            <li role="none"><a role="menuitem" href="zh-tw.html" lang="zh-Hant" data-lang="zh-Hant">繁體中文</a></li>
+            <li role="none"><a role="menuitem" href="vi.html" lang="vi" data-lang="vi">Tiếng Việt</a></li>
+            <li role="none"><a role="menuitem" href="ko.html" lang="ko" data-lang="ko">한국어</a></li>
+            <li role="none"><a role="menuitem" href="id.html" lang="id" data-lang="id">Bahasa Indonesia</a></li>
+            <li role="none"><a role="menuitem" href="my.html" lang="my" data-lang="my">မြန်မာဘာသာ</a></li>
+            <li role="none"><a role="menuitem" href="th.html" lang="th" data-lang="th">ไทย</a></li>
+            <li role="none"><a role="menuitem" href="mn.html" lang="mn" data-lang="mn">Монгол</a></li>
+            <li role="none"><a role="menuitem" href="ru.html" lang="ru" data-lang="ru">Русский</a></li>
+            <li role="none"><a role="menuitem" href="uz.html" lang="uz" data-lang="uz" aria-current="true">Oʻzbekcha</a></li>
+            <li role="none"><a role="menuitem" href="es.html" lang="es" data-lang="es">Español</a></li>
+            <li role="none"><a role="menuitem" href="fr.html" lang="fr" data-lang="fr">Français</a></li>
+            <li role="none"><a role="menuitem" href="ne.html" lang="ne" data-lang="ne">नेपाली</a></li>
+            <li role="none"><a role="menuitem" href="km.html" lang="km" data-lang="km">ភាសាខ្មែរ</a></li>
+          </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+        <div class="eyebrow">Mie universiteti · Muhandislik oliy maktabi</div>
+        <h1>Odamlarga kelishuvga erishishda yordam beradigan sunʼiy intellekt yaratamiz</h1>
+        <p class="hero-lead">Okuhara laboratoriyasi avtomatlashtirilgan muzokara, koʻp agentli tizimlar va LLM asosidagi qaror qabul qilishni qoʻllab-quvvatlashni oʻrganadi. Biz odamlar oʻrniga emas, ular bilan birga ishlaydigan va guruhlarga qaror qabul qilishda yordam beradigan AI yaratamiz.</p>
+        <p class="hero-name">Shun Okuhara, Ph.D.</p>
+        <p class="hero-affil">Mie universiteti Muhandislik oliy maktabi oʻqituvchisi · Nagoya universiteti Ilgʻor tadqiqotlar instituti taklif etilgan tadqiqotchisi</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#admissions">Laboratoriyaga qoʻshiling</a>
+          <a class="button secondary" href="#research">Tadqiqot yoʻnalishlari</a>
+        </div>
+        <div class="keyword-row">
+          <span class="tag">Avtomatlashtirilgan muzokara</span>
+          <span class="tag">Koʻp agentli tizimlar</span>
+          <span class="tag">LLM qaror qoʻllab-quvvatlash</span>
+          <span class="tag">Konsensusga erishish</span>
+          <span class="tag">Inson-AI hamkorligi</span>
+        </div>
+        </div>
+        <aside class="hero-card" aria-label="Profile photo">
+          <div class="profile-photo"><img src="img/profile-main.jpg" alt="Shun Okuhara" /></div>
+          <p class="photo-caption">Shun Okuhara, Lecturer, Graduate School of Engineering, Mie University</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="wrap">
+        <div class="about-text">
+          <h2>Laboratoriya haqida</h2>
+          <p>Laboratoriyaga Mie universiteti Muhandislik oliy maktabi oʻqituvchisi va Nagoya universiteti Ilgʻor tadqiqotlar instituti taklif etilgan tadqiqotchisi Shun Okuhara rahbarlik qiladi. U 2020-yilda Nagoya texnologiya institutida muhandislik boʻyicha Ph.D. darajasini olgan va Kanadadagi Carleton universitetida taklif etilgan professor boʻlgan.</p>
+          <p class="collab">Doimiy hamkorlar orasida Takayuki Ito (Kyoto universiteti), Rafik Hadfi va Mark Klein (MIT) bor. Laboratoriya Kanada bilan ham tadqiqot aloqalarini saqlab turadi. Shun Okuhara Monrealda McGill universiteti va Mila ishtirokidagi qoʻshma seminarda taklif etilgan maʼruza oʻqigan. Bundan tashqari, laboratoriya Kanada Milliy tadqiqot kengashi bilan tadqiqot almashinuvini rivojlantirmoqda, bunga talabalarning tadqiqot tashriflari va Okuharaning taklif etilgan tadqiqotchi sifatidagi turishi kiradi.</p>
+          <p class="collab">Biz sogʻlom ish surʼatini qadrlaymiz va har bir talabaning oʻz karyera yoʻlini hurmat qilamiz. AI yoki dasturlash boʻyicha bilimini hali shakllantirayotgan talabalar ham, oʻrganishga va amalga oshirishni oʻzlari oxiriga yetkazishga tayyor boʻlsa, xush kelibsiz. Qiziquvchanlik va ishlashga tayyorlik kerak.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="research" class="gray-section">
+      <div class="wrap">
+        <h2>Tadqiqot yoʻnalishlari</h2>
+        <p class="section-intro">Bizning asosimiz — qaror qabul qilishni qoʻllab-quvvatlash va konsensusga erishish. Biz buni taʼlim, sogʻliqni saqlash va keksalarni qoʻllab-quvvatlash, hamda tadqiqotni qoʻllab-quvvatlash sohalarida qoʻllaymiz.</p>
+        <div class="cards">
+          <div class="card"><h3>Avtomatlashtirilgan muzokara</h3><p>Masalalar koʻp va oʻzaro bogʻliq boʻlganda odamlarning manfaatlarini ifodalaydigan va kelishuvlarni izlaydigan muzokara agentlari.</p></div>
+          <div class="card"><h3>Koʻp agentli konsensus</h3><p>Eng baland ovoz xonani egallab olishiga yoʻl qoʻymay, guruhlarga qarorga kelishda yordam beradigan protokollar va tizimlar.</p></div>
+          <div class="card"><h3>LLM asosidagi qaror qoʻllab-quvvatlash</h3><p>Odamlar aslida nimani afzal koʻrishini aniqlaydigan, tartiblaydigan va tushuntiradigan, katta til modellariga qurilgan dialog agentlari.</p></div>
+          <div class="card"><h3>Tushuntiriladigan, insonga yoʻnaltirilgan AI</h3><p>AI mulohazasini tushunarli saqlaydigan, shunda yakuniy qaror inson nazoratida qoladigan usullar.</p></div>
+        </div>
+        <p class="apply-note">Qoʻllanishlar taʼlim, sogʻliqni saqlash va keksalarni qoʻllab-quvvatlash, hamda AI for Science sohalarini qamrab oladi. Agar qiziqishingiz shunga yaqin boʻlsa, suhbatlashishdan mamnun boʻlamiz.</p>
+      </div>
+    </section>
+
+    <section id="talks">
+      <div class="wrap">
+        <h2>Maʼruzalar va taklif etilgan leksiyalar</h2>
+        <p class="section-intro">Shun Okuhara maʼruzalar, seminarlar va leksiyalar uchun takliflarni qabul qiladi, jumladan korporativ treninglar, universitet professor-oʻqituvchilarini rivojlantirish, mahalliy hokimiyatlar va mintaqaviy guruhlar uchun seminarlar, ilmiy uchrashuvlar va ommabop darslar.</p>
+        <div class="cards">
+          <div class="card"><h3>AI agentlari jamiyatni qanday oʻzgartiradi</h3><p>Generativ AI, LLM va avtonom AI agentlaridagi tendensiyalar hamda ularning ish, tadqiqot va taʼlim uchun maʼnosi.</p><p class="talk-aud">Kompaniyalar, universitetlar va keng jamoatchilik uchun</p></div>
+          <div class="card"><h3>AI yordamida konsensusga erishish va qaror qoʻllab-quvvatlash</h3><p>Muzokara AI, koʻp agentli tizimlar va muhokama qoʻllab-quvvatlash odamlarga qaror qabul qilishda qanday yordam berishi mumkin.</p><p class="talk-aud">Mahalliy hokimiyatlar, kompaniyalar va oʻquv guruhlari uchun</p></div>
+          <div class="card"><h3>AI for Science va tadqiqot avtomatizatsiyasi</h3><p>AI tadqiqot rejalashtirish, adabiyot tahlili, tajriba qoʻllab-quvvatlash va ilmiy yozuvni qanday qayta shakllantirmoqda.</p><p class="talk-aud">Universitetlar va tadqiqot muassasalari uchun</p></div>
+          <div class="card"><h3>Generativ AI davrida taʼlim va AI savodxonligi</h3><p>Oliy taʼlim va maʼlumotlar fani taʼlimida generativ AIdan foydalanish, uning imkoniyatlari va qiyinchiliklari bilan.</p><p class="talk-aud">Maktablar, universitetlar va oʻqituvchilar uchun</p></div>
+        </div>
+        <h3 class="past-h3">Tanlangan oldingi maʼruzalar</h3>
+        <ul class="past-list">
+          <li><span class="past-date">2026.3</span> Tohoku universiteti Ochiq fan seminari. «LLM strategies for the AI for Science era: practical know-how for redesigning the research process.» Tashkilotchi: Tohoku universiteti Tadqiqotlarni boshqarish markazi. <a class="pdf-link" href="pdf/tohoku-ai-for-science-2026.pdf" target="_blank" rel="noopener">Varaqa</a></li>
+          <li><span class="past-date">2025.8</span> «Agreement Generation from Negotiation Dialogues Using Utility Values and LLMs.» «Exploring Frontiers in AI» tadbiridagi taklif etilgan maʼruza, McGill universiteti va Mila, Monreal. <a class="pdf-link" href="pdf/mcgill-mila-seminar-2025.pdf" target="_blank" rel="noopener">Plakat</a></li>
+          <li><span class="past-date">2022.11</span> «The next step beyond IoT: multi-agent systems and real-world applications.» Sanoat-akademiya-mintaqa seminari; tashkilotchilar: Sanjusan banki, Sanjusan tadqiqot instituti, Mie universiteti va Yokkaichi savdo-sanoat palatasi. <a class="pdf-link" href="pdf/mie-industry-seminar-2022.pdf" target="_blank" rel="noopener">Varaqa</a></li>
+          <li><span class="past-date">2022.4</span> Mie universiteti maʼlumotlar fani ochiq seminari (2-chi). «Real-world deployment of multi-agent systems as DX spreads: the state and challenges of distributed AI.» Hammuassislar: Axborot taʼlimi qoʻmitasi va Axborot taʼlimi tadqiqot tashkiloti (universitet miqyosidagi FD). <a class="pdf-link" href="img/ds-seminar-2022.jpg" target="_blank" rel="noopener">Varaqa</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="photos" class="gray-section">
+      <div class="wrap">
+        <h2>Faoliyat</h2>
+        <p class="section-intro">Maʼruzalar, tadqiqot taqdimotlari va xalqaro hamkorlik lavhalari.</p>
+        <div class="photo-grid">
+          <figure class="photo-fig"><img src="img/talk-photo.jpg" alt="Maʼruzalar va tadqiqot taqdimotlari" /><figcaption>Maʼruzalar va tadqiqot taqdimotlari</figcaption></figure>
+          <figure class="photo-fig"><img src="img/canada-collab.jpg" alt="Chet ellik tadqiqotchilar bilan xalqaro hamkorlik va seminarlar" /><figcaption>Chet ellik tadqiqotchilar bilan xalqaro hamkorlik va seminarlar</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="welcome">
+      <div class="wrap">
+        <h2>Biz kutayotgan talabalar</h2>
+        <p class="section-intro">Qaysi sohadan kelishingizdan qatʼi nazar, yaratishni, sinashni va eʼlon qilishni istagan talabalardan xabar olishdan mamnunmiz.</p>
+        <ul class="welcome-list">
+          <li>AI, maʼlumotlar fani, koʻp agentli tizimlar, LLM va inson-AI hamkorligiga qiziqadi</li>
+          <li>Yangi usullar va maqolalarni mustaqil oʻrganib, oʻz tadqiqotini olib bora oladi</li>
+          <li>Dasturlashga (masalan, Python) va tizimlar qurishga intiladi</li>
+          <li>Xalqaro konferensiyalarda taqdim etish va ingliz tilida maqola yozishni xohlaydi</li>
+          <li>AIni taʼlim, sogʻliqni saqlash, keksalarni qoʻllab-quvvatlash va mintaqaviy masalalar kabi boshqa sohalar bilan birlashtirishga qiziqadi</li>
+          <li>Jamoa bilan muhokama qilib gʻoyalarni ishlab chiqishda oʻzini qulay his qiladi</li>
+        </ul>
+        <p class="apply-note">Biz turli sohalardan kelgan talabalarni kutib olamiz — nafaqat muhandislik, balki axborot fani, matematika, taʼlim, psixologiya, kognitiv fan va ijtimoiy fanlar ham. Eng muhimi — AI va axborot fanini oʻrganishga boʻlgan intilish hamda ishingizni amalga oshirish va baholashgacha oʻzingiz olib borishga tayyorlik.</p>
+      </div>
+    </section>
+
+    <section id="admissions">
+      <div class="wrap">
+        <div class="admit">
+          <h2>Xalqaro talabalar xush kelibsiz</h2>
+          <p>Biz xalqaro magistratura va doktorantura talabalariga rahbarlik qilamiz va Osiyo boʻylab bir nechta hamkor universitetlar bilan ishlaymiz. Muhandislikdan tashqari, jumladan gumanitar yoki ijtimoiy fan sohasidan boʻlgan nomzodlar ham xush kelibsiz. Biz bilan bogʻlanishdan oldin quyidagi fikrlarni oʻqib chiqing. <strong>Ammo shuni yodda tutingki, ushbu laboratoriyada tahsil olish va tadqiqot olib borish uchun yetarli darajada yapon tilini bilish talab etiladi (quyiga qarang).</strong></p>
+          <div class="admit-notes">
+            <p><strong>Til.</strong> Ilmiy rahbarlik, laboratoriya seminarlari va universitet rasmiylashtiruv jarayonlari asosan yapon tilida olib boriladi. Nomzodlardan laboratoriya faoliyatida qatnashish va magistratura yoki doktoranturani muvaffaqiyatli tugatish uchun yetarli darajada yapon tilini bilish kutiladi. Ingliz tili maqolalarni o'qish va yozishda ishlatiladi, shu sababli ingliz tilini bilish qadrli, biroq u kundalik rahbarlik va darslar uchun zarur bo'lgan yapon tilining o'rnini bosa olmaydi. Hozircha yapon tilida tahsil olib, tadqiqot qila olmaydigan nomzodlar qabul qilinishi ehtimoldan yiroq.</p>
+            <p><strong>Avval talablarni tekshiring.</strong> Nomzodlar ariza topshirishdan oldin Mie universiteti va har bir stipendiya dasturi belgilagan qabul, til va akademik talablarni oʻzlari tasdiqlashlari shart. Agar bular bajarilmasa, biz sizni qabul qila olmasligimiz yoki tavsiya hujjatlarini tayyorlay olmasligimiz mumkin.</p>
+            <p><strong>Qabul kafolatlanmaydi.</strong> Biz murojaatlarni qadrlaymiz, ammo murojaat, hatto batafsil boʻlsa ham, qabulni kafolatlamaydi. Biz til bilimi, akademik koʻrsatkichlar, tadqiqot rejasi va rahbarlik imkoniyatimizni birgalikda baholaymiz.</p>
+          </div>
+          <div class="fund-grid">
+            <div class="fund-card"><h3>MEXT stipendiyasi</h3><p>2027 oʻquv yilidan boshlab MEXT universitet tavsiyasi tizimidagi oʻzgarishlar tufayli koʻplab universitetlarda magistratura oʻrinlari bekor qilindi va hozirda Mie universiteti Muhandislik magistratura maktabida ham bunday oʻrin yoʻq. Magistratura nomzodlari elchixona tavsiyasi yoʻlini yoki boshqa moliyalashtirish manbalarini koʻrib chiqishlari tavsiya etiladi. Doktorantura uchun universitet tavsiyasi mavjud, lekin cheklangan va har tomonlama baholanadi (til, baholar, tadqiqot rejasi, mosligi). Kirish imtihoni aprel va oktyabr qabullari uchun avgust oyida oʻtkaziladi, shuning uchun iyun oyigacha biz bilan bogʻlaning.</p></div>
+            <div class="fund-card"><h3>Davlat va tashqi stipendiyalar</h3><p>Ariza topshirishdan oldin dasturning shartlari va til talablarini tekshiring. Agar talab qilingan ballar yoki shartlar bajarilmasa, biz rahbarlik hujjatlarini tayyorlay olmaymiz.</p></div>
+            <div class="fund-card"><h3>Oʻz mablagʻi va tadqiqot talabalari</h3><p>Oʻz mablagʻi hisobidan oʻqiydigan nomzodlar va qabuldan oldingi tadqiqot talabalari (kenkyusei) tadqiqotga mosligi, til bilimi, akademik koʻrsatkichlari va imkoniyatimizga qarab alohida koʻrib chiqiladi. Oldindan maslahat qabulni kafolatlamaydi.</p></div>
+          </div>
+          <p class="tutor-note">Yangi xalqaro magistratura va doktorantura talabalariga kelganidan keyingi dastlabki oylar (taxminan uch oy) uchun yapon tilida gaplashadigan universitet tyutori biriktiriladi; u kundalik turmushni yoʻlga qoʻyishda, yapon tilida va oʻz sohangizda oʻqishni boshlashda yordam beradi. Kreditlar, darslar va tadqiqot boʻyicha doimiy qoʻllab-quvvatlash asosan rahbar va laboratoriya tomonidan beriladi.</p>
+          <a class="button primary" href="#contact">Laboratoriyaga yozish</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="gray-section">
+      <div class="wrap">
+        <div class="contact-box">
+          <h2>Aloqa</h2>
+          <p class="section-intro">Qabul, tadqiqot yoki maʼruza takliflari boʻyicha toʻgʻridan-toʻgʻri laboratoriyaga yozing. Tez javob berishimiz uchun maʼlumotingiz va tajribangiz, tadqiqot qiziqishlaringiz, boshlash rejalashtirilgan semestr va moliyalashtirish rejangizni (MEXT, boshqa stipendiya, oʻz mablagʻi yoki hali aniqlanmagan) kiriting.</p>
+          <dl class="contact-grid">
+            <div><dt>Rahbar</dt><dd>Shun Okuhara, Ph.D.</dd></div>
+            <div><dt>Email</dt><dd><a id="email-link" href="#contact" style="color:var(--blue);font-weight:700;">okuhara [at] info.mie-u.ac.jp</a></dd></div>
+            <div><dt>Manzil</dt><dd>Faculty of Engineering Bldg. 6, Mie University, 1577 Kurimamachiya-cho, Tsu, Mie 514-8507, Japan</dd></div>
+          </dl>
+          <a class="button primary" id="email-button" href="#contact">Laboratoriyaga yozish</a>
+        </div>
+
+        <h2 style="margin-top:48px;">Qoʻshimcha maʼlumot</h2>
+        <p class="section-intro">Quyidagi sahifalarda toʻliq maʼlumot bor. Laboratoriya va shaxsiy saytlar yapon tilida; researchmapdagi nashrlarni ingliz tilida koʻrish mumkin.</p>
+        <div class="links">
+          <a class="link-card" href="achievement-uz.html"><strong>Nashrlar</strong><span>Maqolalar, maʼruzalar va kitoblarning toʻliq roʻyxati.</span></a>
+          <a class="link-card" href="https://researchmap.jp/okuhara_shun" target="_blank" rel="noopener"><strong>Nashrlar (researchmap)</strong><span>Maqolalar va maʼruzalarning toʻliq roʻyxati. Ingliz tilida koʻrsatish mavjud.</span></a>
+          <a class="link-card" href="https://sites.google.com/view/okuharalab/" target="_blank" rel="noopener"><strong>Laboratoriya sayti (yapon tilida)</strong><span>Aʼzolar, laboratoriya hayoti va talabalar uchun maʼlumot.</span></a>
+          <a class="link-card" href="index.html"><strong>Shaxsiy sayt (yapon tilida)</strong><span>Maʼruzalar, faoliyat va batafsil profil.</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div>Okuhara laboratoriyasi, Muhandislik oliy maktabi, Mie universiteti</div>
+      <div>© 2026 Shun Okuhara</div>
+    </div>
+  </footer>
+
+  <script>
+    // --- Language dropdown: click to toggle, click-outside / Esc to close ---
+    document.querySelectorAll('.lang').forEach(function (box) {
+      var btn = box.querySelector('.lang-btn');
+      if (!btn) return;
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var open = box.getAttribute('aria-expanded') === 'true';
+        document.querySelectorAll('.lang').forEach(function (b) {
+          b.setAttribute('aria-expanded', 'false');
+          var bb = b.querySelector('.lang-btn'); if (bb) bb.setAttribute('aria-expanded', 'false');
+        });
+        box.setAttribute('aria-expanded', open ? 'false' : 'true');
+        btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      });
+    });
+    document.addEventListener('click', function () {
+      document.querySelectorAll('.lang').forEach(function (b) {
+        b.setAttribute('aria-expanded', 'false');
+        var bb = b.querySelector('.lang-btn'); if (bb) bb.setAttribute('aria-expanded', 'false');
+      });
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') document.querySelectorAll('.lang').forEach(function (b) { b.setAttribute('aria-expanded', 'false'); });
+    });
+
+    // Show mobile language button when the inline nav is hidden
+    function syncLangVisibility() {
+      var mobile = document.getElementById('langMobile');
+      if (!mobile) return;
+      mobile.style.display = window.matchMedia('(max-width: 760px)').matches ? 'block' : 'none';
+    }
+    syncLangVisibility();
+    window.addEventListener('resize', syncLangVisibility);
+
+    // Remember the language a visitor picks, so the root page does not redirect them later.
+    document.querySelectorAll('.lang-menu a[data-lang]').forEach(function (a) {
+      a.addEventListener('click', function () {
+        try { localStorage.setItem('preferredLang', a.getAttribute('data-lang')); } catch (err) {}
+      });
+    });
+
+    // --- Email: assemble at runtime to cut down on scraping ---
+    (function () {
+      var user = 'okuhara', domain = 'info.mie-u.ac.jp';
+      var addr = user + '@' + domain;
+      var link = document.getElementById('email-link');
+      if (link) { link.href = 'mailto:' + addr; }
+      var btn = document.getElementById('email-button');
+      if (btn) { btn.href = 'mailto:' + addr; }
+    })();
+  </script>
+</body>
+</html>
