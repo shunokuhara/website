@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Okuhara Laboratory | Human-AI Collaboration, Negotiation & Consensus (Mie University)</title>
-  <meta name="description" content="Okuhara Laboratory, Graduate School of Engineering, Mie University. Automated negotiation, multi-agent systems, LLM-based decision support, and human-AI collaboration. We welcome international master's and PhD students. Government and external scholarships supported." />
+  <title>Shun Okuhara | Human-AI Collaboration, Negotiation & Consensus (Mie University)</title>
+  <meta name="description" content="Shun Okuhara, Graduate School of Engineering, Mie University. Automated negotiation, multi-agent systems, LLM-based decision support, and human-AI collaboration. We welcome international master's and PhD students. Government and external scholarships supported." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600&family=Noto+Sans+Myanmar:wght@400;600&family=Noto+Sans+KR:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Khmer:wght@400;600&display=swap" rel="stylesheet" />
@@ -168,13 +168,14 @@
     .photo-fig img { width: 100%; height: 240px; object-fit: cover; }
     .photo-fig figcaption { padding: 12px 16px; font-size: 14px; color: var(--muted); }
 </style>
+<link rel="stylesheet" href="css/lab.css">
 </head>
-<body>
+<body class="international">
   <header class="site-header">
     <div class="header-inner">
-      <a class="logo" href="en.html">Okuhara Laboratory<span>Mie University, Graduate School of Engineering</span></a>
+      <a class="logo" href="en.html">Shun Okuhara<span>Mie University</span></a>
       <nav class="nav" aria-label="Primary">
-        <a href="#about">Lab & PI</a>
+        <a href="#about">Profile</a>
         <a href="#research">Research</a>
         <a href="#talks">Talks</a>
         <a href="#welcome">Students</a>
@@ -232,43 +233,55 @@
             <li role="none"><a role="menuitem" href="km.html" lang="km" data-lang="km">ភាសាខ្មែរ</a></li>
           </ul>
       </div>
-    </div>
+    <button class="intl-toggle" aria-label="Menu" aria-expanded="false">☰</button></div>
   </header>
 
   <main id="top">
     <section class="hero">
       <div class="hero-inner">
         <div>
-        <div class="eyebrow">Mie University · Graduate School of Engineering</div>
-        <h1>Building AI that helps people reach agreement</h1>
-        <p class="hero-lead">Okuhara Laboratory studies automated negotiation, multi-agent systems, and LLM-based decision support. We design AI that works alongside people and helps groups decide, rather than deciding for them.</p>
-        <p class="hero-name">Shun Okuhara, Ph.D.</p>
-        <p class="hero-affil">Lecturer, Graduate School of Engineering, Mie University · Visiting Researcher, Institute for Advanced Research, Nagoya University</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#admissions">Join the lab</a>
-          <a class="button secondary" href="#research">Research themes</a>
+        <div class="eyebrow">Human–AI Collaboration &amp; Governance</div><h1>Finding the right balance between people and AI.</h1>
+        <p class="hero-lead">What can we delegate to AI, and when should people step in? I study how people and AI share decisions and responsibility in automated negotiation and decision support.</p>
+        
+        
+        <div class="hero-actions"><a class="button primary" href="#invite">Speaking & media requests</a><a class="button secondary" href="achievement-en.html">Publications</a></div>
+        
         </div>
-        <div class="keyword-row">
-          <span class="tag">Automated negotiation</span>
-          <span class="tag">Multi-agent systems</span>
-          <span class="tag">LLM decision support</span>
-          <span class="tag">Consensus building</span>
-          <span class="tag">Human-AI collaboration</span>
-        </div>
-        </div>
-        <aside class="hero-card" aria-label="Profile photo">
-          <div class="profile-photo"><img src="img/profile-main.jpg" alt="Shun Okuhara" /></div>
-          <p class="photo-caption">Shun Okuhara, Lecturer, Graduate School of Engineering, Mie University</p>
-        </aside>
-      </div>
+        
+      <div class="balance">
+  <div class="print" aria-hidden="true"><div class="disc human">Human</div><div class="disc ai">AI</div></div>
+  <div class="control">
+    <label for="delegate">How much of a negotiation would you delegate to AI?</label>
+    <div class="track"><span>Human-led</span><input id="delegate" type="range" min="0" max="4" value="2" aria-valuetext="AI drafts an agreement. A person makes the final decision." data-steps="A person sets the terms, negotiates and decides.|AI organizes the terms. A person makes offers and negotiates.|AI drafts an agreement. A person makes the final decision.|AI negotiates and asks for approval before agreeing.|AI negotiates and agrees within limits set by a person."><span>AI-led</span></div>
+    <output for="delegate">AI drafts an agreement. A person makes the final decision.</output>
+  </div>
+</div></div>
     </section>
+<section class="speaking"><div class="wrap">
+ <div class="s-head"><h2>Selected talks</h2><a href="#talks">Explore topics ↓</a></div>
+ <div class="events"><a href="pdf/tohoku-ai-for-science-2026.pdf" target="_blank" rel="noopener"><small>2026.03 <span>PDF ↗</span></small><strong>Tohoku University</strong>Open Science Seminar on AI for Science</a><a href="pdf/mcgill-mila-seminar-2025.pdf" target="_blank" rel="noopener"><small>2025.08 <span>PDF ↗</span></small><strong>McGill University & Mila</strong>Invited talk on generating agreements from negotiation dialogues</a><a href="pdf/mie-industry-seminar-2022.pdf" target="_blank" rel="noopener"><small>2022.11 <span>PDF ↗</span></small><strong>Sanjusan Bank & regional partners</strong>Industry seminar on practical applications of multi-agent systems</a></div>
+ <div id="invite"><div><h2>Speaking & media requests</h2><p>You can get in touch before the topic or date is fixed.</p></div>
+ <div><div class="request-actions"><a class="button primary" href="mailto:okuhara&#64;info.mie-u.ac.jp?subject=Speaking%20invitation&amp;body=Dear%20Dr.%20Okuhara%2C%0D%0A%0D%0AOrganization%20and%20contact%20name%3A%20%0D%0ATopic%3A%20%0D%0AAudience%20and%20size%3A%20%0D%0ADate%2C%20time%20zone%20and%20duration%3A%20%0D%0AVenue%20or%20format%3A%20%0D%0AHonorarium%20and%20travel%3A%20">Invite me to speak ↗</a><a class="button secondary" href="mailto:okuhara&#64;info.mie-u.ac.jp?subject=Interview%20request&amp;body=Dear%20Dr.%20Okuhara%2C%0D%0A%0D%0AOutlet%20and%20contact%20name%3A%20%0D%0AStory%20or%20topic%3A%20%0D%0APreferred%20date%20and%20duration%3A%20%0D%0AFormat%3A%20%0D%0APublication%20date%3A%20">Request an interview ↗</a></div>
+ <small>Opens a draft in your email app. <a href="#contact">Contact details</a></small></div></div>
+ </div></section>
+ <section id="talks" class="gray-section"><div class="wrap">
+ <div class="section-title"><div class="label">Talks &amp; Seminars</div><h2>Speaking topics</h2>
+ <p>I adapt each talk to the audience, from school classes and community groups to research seminars and corporate training.</p></div>
+ <div class="topic-list"><article><small>Communities and local governments</small><h3>Finding the right balance between people and AI</h3><p>Everyday choices and community discussions illustrate when AI advice helps and when people should step in.</p><a aria-label="Finding the right balance between people and AI — Speaking invitation" href="mailto:okuhara&#64;info.mie-u.ac.jp?subject=Speaking%20invitation&amp;body=Dear%20Dr.%20Okuhara%2C%0D%0A%0D%0AOrganization%20and%20contact%20name%3A%20%0D%0ATopic%3A%20Finding%20the%20right%20balance%20between%20people%20and%20AI%0D%0AAudience%20and%20size%3A%20%0D%0ADate%2C%20time%20zone%20and%20duration%3A%20%0D%0AVenue%20or%20format%3A%20%0D%0AHonorarium%20and%20travel%3A%20">Ask about this talk ↗</a></article><article><small>Companies and business leaders</small><h3>How much work should we delegate to AI?</h3><p>From preparing a quote to negotiating with a supplier, where should a person have to sign off?</p><a aria-label="How much work should we delegate to AI? — Speaking invitation" href="mailto:okuhara&#64;info.mie-u.ac.jp?subject=Speaking%20invitation&amp;body=Dear%20Dr.%20Okuhara%2C%0D%0A%0D%0AOrganization%20and%20contact%20name%3A%20%0D%0ATopic%3A%20How%20much%20work%20should%20we%20delegate%20to%20AI%3F%0D%0AAudience%20and%20size%3A%20%0D%0ADate%2C%20time%20zone%20and%20duration%3A%20%0D%0AVenue%20or%20format%3A%20%0D%0AHonorarium%20and%20travel%3A%20">Ask about this talk ↗</a></article><article><small>Public agencies and businesses</small><h3>Who is accountable when AI gets it wrong?</h3><p>How can records, approval procedures and appeals help people understand and challenge a decision?</p><a aria-label="Who is accountable when AI gets it wrong? — Speaking invitation" href="mailto:okuhara&#64;info.mie-u.ac.jp?subject=Speaking%20invitation&amp;body=Dear%20Dr.%20Okuhara%2C%0D%0A%0D%0AOrganization%20and%20contact%20name%3A%20%0D%0ATopic%3A%20Who%20is%20accountable%20when%20AI%20gets%20it%20wrong%3F%0D%0AAudience%20and%20size%3A%20%0D%0ADate%2C%20time%20zone%20and%20duration%3A%20%0D%0AVenue%20or%20format%3A%20%0D%0AHonorarium%20and%20travel%3A%20">Ask about this talk ↗</a></article><article><small>Schools and education boards</small><h3>What should students learn in the age of generative AI?</h3><p>Classroom examples show how students can check AI answers and explain their reasoning in their own words.</p><a aria-label="What should students learn in the age of generative AI? — Speaking invitation" href="mailto:okuhara&#64;info.mie-u.ac.jp?subject=Speaking%20invitation&amp;body=Dear%20Dr.%20Okuhara%2C%0D%0A%0D%0AOrganization%20and%20contact%20name%3A%20%0D%0ATopic%3A%20What%20should%20students%20learn%20in%20the%20age%20of%20generative%20AI%3F%0D%0AAudience%20and%20size%3A%20%0D%0ADate%2C%20time%20zone%20and%20duration%3A%20%0D%0AVenue%20or%20format%3A%20%0D%0AHonorarium%20and%20travel%3A%20">Ask about this talk ↗</a></article><article><small>Companies and industry groups</small><h3>How AI agents could change work</h3><p>What changes for people when agents coordinate schedules and negotiate terms on their behalf?</p><a aria-label="How AI agents could change work — Speaking invitation" href="mailto:okuhara&#64;info.mie-u.ac.jp?subject=Speaking%20invitation&amp;body=Dear%20Dr.%20Okuhara%2C%0D%0A%0D%0AOrganization%20and%20contact%20name%3A%20%0D%0ATopic%3A%20How%20AI%20agents%20could%20change%20work%0D%0AAudience%20and%20size%3A%20%0D%0ADate%2C%20time%20zone%20and%20duration%3A%20%0D%0AVenue%20or%20format%3A%20%0D%0AHonorarium%20and%20travel%3A%20">Ask about this talk ↗</a></article><article><small>Universities and research institutes</small><h3>AI for Science and the future of research</h3><p>Where can AI help with literature reviews, experimental design and writing, and what must researchers verify?</p><a aria-label="AI for Science and the future of research — Speaking invitation" href="mailto:okuhara&#64;info.mie-u.ac.jp?subject=Speaking%20invitation&amp;body=Dear%20Dr.%20Okuhara%2C%0D%0A%0D%0AOrganization%20and%20contact%20name%3A%20%0D%0ATopic%3A%20AI%20for%20Science%20and%20the%20future%20of%20research%0D%0AAudience%20and%20size%3A%20%0D%0ADate%2C%20time%20zone%20and%20duration%3A%20%0D%0AVenue%20or%20format%3A%20%0D%0AHonorarium%20and%20travel%3A%20">Ask about this talk ↗</a></article></div><details class="past"><summary>Past talk titles and materials</summary><h3 class="past-h3">Selected past talks</h3>
+        <ul class="past-list">
+          <li><span class="past-date">2026.3</span> Tohoku University Open Science Seminar. "LLM strategies for the AI for Science era: practical know-how for redesigning the research process." Hosted by the Research Management Center, Tohoku University. <a class="pdf-link" href="pdf/tohoku-ai-for-science-2026.pdf" target="_blank" rel="noopener">Flyer</a></li>
+          <li><span class="past-date">2025.8</span> "Agreement Generation from Negotiation Dialogues Using Utility Values and LLMs." Invited lecture at "Exploring Frontiers in AI," McGill University and Mila, Montreal. <a class="pdf-link" href="pdf/mcgill-mila-seminar-2025.pdf" target="_blank" rel="noopener">Poster</a></li>
+          <li><span class="past-date">2022.11</span> "The next step beyond IoT: multi-agent systems and real-world applications." Industry-academia-regional seminar hosted by Sanjusan Bank, Sanjusan Research Institute, Mie University, and the Yokkaichi Chamber of Commerce. <a class="pdf-link" href="pdf/mie-industry-seminar-2022.pdf" target="_blank" rel="noopener">Flyer</a></li>
+          <li><span class="past-date">2022.4</span> Mie University DS Public Seminar (2nd). "Real-world deployment of multi-agent systems as DX spreads: the state and challenges of distributed AI." Co-hosted by the Information Education Committee and the Information Education Research Organization (university-wide FD). <a class="pdf-link" href="img/ds-seminar-2022.jpg" target="_blank" rel="noopener">Flyer</a></li>
+        </ul>
+      </details></div></section>
 
     <section id="about" class="about">
       <div class="wrap">
-        <div class="about-text">
-          <h2>About the lab</h2>
-          <p>The lab is led by Shun Okuhara, Lecturer at the Graduate School of Engineering, Mie University, and Visiting Researcher at the Institute for Advanced Research, Nagoya University. He received his Ph.D. in Engineering from Nagoya Institute of Technology in 2020 and was a Visiting Professor at Carleton University in Canada.</p>
-          <p class="collab">Frequent collaborators include Takayuki Ito (Kyoto University), Rafik Hadfi, and Mark Klein (MIT). The lab also maintains research connections with Canada. Shun Okuhara has given an invited talk at a joint seminar involving McGill University and Mila in Montreal. In addition, the lab is developing research exchange with the National Research Council of Canada, including student research visits and Okuhara's stay as a visiting researcher.</p>
+        <div class="pi"><img src="img/profile-main.jpg" alt="Shun Okuhara" /><div><p class="hero-name">Shun Okuhara, Ph.D.</p><p class="hero-affil">Lecturer, Graduate School of Engineering, Mie University · Visiting Researcher, Institute for Advanced Research, Nagoya University</p></div></div><div class="about-text">
+          <h2>About me</h2>
+          <p>I am a Senior Lecturer at the Graduate School of Engineering, Mie University, and Visiting Researcher at the Institute for Advanced Research, Nagoya University. I received my Ph.D. in Engineering from Nagoya Institute of Technology in 2020 and was a Visiting Professor at Carleton University in Canada.</p>
+          <p class="collab">Frequent collaborators include Takayuki Ito (Kyoto University), Rafik Hadfi, and Mark Klein (MIT). I also maintain research connections with Canada. Shun Okuhara has given an invited talk at a joint seminar involving McGill University and Mila in Montreal. In addition, the lab is developing research exchange with the National Research Council of Canada, including student research visits and Okuhara's stay as a visiting researcher.</p>
           <p class="collab">We value a healthy pace of work and respect each student's own career path. Students still building their AI or programming background are welcome, as long as they are ready to learn and to carry the implementation through themselves. You need to be curious and willing to do the work.</p>
         </div>
       </div>
@@ -277,7 +290,7 @@
     <section id="research" class="gray-section">
       <div class="wrap">
         <h2>Research themes</h2>
-        <p class="section-intro">Our core is decision support and consensus building. Education, healthcare and elderly support, and research support are the fields where we apply it.</p>
+        <p class="section-intro">My research focuses on decision support and consensus building. Education, healthcare and elderly support, and research support are the fields where we apply it.</p>
         <div class="cards">
           <div class="card"><h3>Automated negotiation</h3><p>Negotiation agents that represent people's interests and search for agreements when issues are many and interdependent.</p></div>
           <div class="card"><h3>Multi-agent consensus</h3><p>Protocols and systems that help groups reach a decision without letting the loudest voice dominate the room.</p></div>
@@ -285,28 +298,16 @@
           <div class="card"><h3>Explainable, human-centered AI</h3><p>Methods that keep an AI's reasoning understandable, so the person stays in control of the final decision.</p></div>
         </div>
         <p class="apply-note">Applications span education, healthcare and elderly support, and AI for Science. If your interest sits next to these, we are glad to talk.</p>
-      </div>
+      <div class="keyword-row">
+          <span class="tag">Automated negotiation</span>
+          <span class="tag">Multi-agent systems</span>
+          <span class="tag">LLM decision support</span>
+          <span class="tag">Consensus building</span>
+          <span class="tag">Human-AI collaboration</span>
+        </div></div>
     </section>
 
-    <section id="talks">
-      <div class="wrap">
-        <h2>Talks and invited lectures</h2>
-        <p class="section-intro">Shun Okuhara accepts invitations for talks, seminars, and lectures, including corporate training, university faculty development, seminars for local governments and regional groups, academic meetings, and outreach classes.</p>
-        <div class="cards">
-          <div class="card"><h3>How AI agents will change society</h3><p>Trends in generative AI, LLMs, and autonomous AI agents, and what they mean for work, research, and education.</p><p class="talk-aud">For companies, universities, and general audiences</p></div>
-          <div class="card"><h3>Consensus building and decision support with AI</h3><p>How negotiation AI, multi-agent systems, and discussion support can help people make decisions.</p><p class="talk-aud">For local governments, companies, and study groups</p></div>
-          <div class="card"><h3>AI for Science and research automation</h3><p>How AI is reshaping research planning, literature review, experiment support, and academic writing.</p><p class="talk-aud">For universities and research institutions</p></div>
-          <div class="card"><h3>Education and AI literacy in the age of generative AI</h3><p>Using generative AI in higher education and data-science education, with its opportunities and challenges.</p><p class="talk-aud">For high schools, universities, and educators</p></div>
-        </div>
-        <h3 class="past-h3">Selected past talks</h3>
-        <ul class="past-list">
-          <li><span class="past-date">2026.3</span> Tohoku University Open Science Seminar. "LLM strategies for the AI for Science era: practical know-how for redesigning the research process." Hosted by the Research Management Center, Tohoku University. <a class="pdf-link" href="pdf/tohoku-ai-for-science-2026.pdf" target="_blank" rel="noopener">Flyer</a></li>
-          <li><span class="past-date">2025.8</span> "Agreement Generation from Negotiation Dialogues Using Utility Values and LLMs." Invited lecture at "Exploring Frontiers in AI," McGill University and Mila, Montreal. <a class="pdf-link" href="pdf/mcgill-mila-seminar-2025.pdf" target="_blank" rel="noopener">Poster</a></li>
-          <li><span class="past-date">2022.11</span> "The next step beyond IoT: multi-agent systems and real-world applications." Industry-academia-regional seminar hosted by Sanjusan Bank, Sanjusan Research Institute, Mie University, and the Yokkaichi Chamber of Commerce. <a class="pdf-link" href="pdf/mie-industry-seminar-2022.pdf" target="_blank" rel="noopener">Flyer</a></li>
-          <li><span class="past-date">2022.4</span> Mie University DS Public Seminar (2nd). "Real-world deployment of multi-agent systems as DX spreads: the state and challenges of distributed AI." Co-hosted by the Information Education Committee and the Information Education Research Organization (university-wide FD). <a class="pdf-link" href="img/ds-seminar-2022.jpg" target="_blank" rel="noopener">Flyer</a></li>
-        </ul>
-      </div>
-    </section>
+    
 
     <section id="photos" class="gray-section">
       <div class="wrap">
@@ -351,7 +352,7 @@
             <div class="fund-card"><h3>Privately funded & research students</h3><p>Privately funded applicants and pre-enrollment research students (kenkyusei) are considered individually, based on research fit, language ability, academic record, and our capacity. A prior consultation does not guarantee acceptance.</p></div>
           </div>
           <p class="tutor-note">New international master's and doctoral students are assigned a Japanese-speaking university tutor for the first months after arrival (about three months), who helps with daily-life setup, Japanese, and getting started with studies in your field. Ongoing support for credits, classes, and research comes mainly from the supervisor and the lab.</p>
-          <a class="button primary" href="#contact">Email the lab</a>
+          <a class="button primary" href="#contact">Contact me</a>
         </div>
       </div>
     </section>
@@ -360,13 +361,13 @@
       <div class="wrap">
         <div class="contact-box">
           <h2>Contact</h2>
-          <p class="section-intro">For admissions, research, or talk invitations, email the lab directly. To help us reply quickly, please include your background, your research interests, your intended start term, and your funding plan (MEXT, another scholarship, privately funded, or undecided).</p>
+          <p class="section-intro">For speaking invitations or interviews, use the <a href="#invite">request templates</a>. For admissions, please include your background, research interests, intended start term and funding plan.</p>
           <dl class="contact-grid">
             <div><dt>Principal investigator</dt><dd>Shun Okuhara, Ph.D.</dd></div>
             <div><dt>Email</dt><dd><a id="email-link" href="#contact" style="color:var(--blue);font-weight:700;">okuhara [at] info.mie-u.ac.jp</a></dd></div>
             <div><dt>Address</dt><dd>Faculty of Engineering Bldg. 6, Mie University, 1577 Kurimamachiya-cho, Tsu, Mie 514-8507, Japan</dd></div>
           </dl>
-          <a class="button primary" id="email-button" href="#contact">Email the lab</a>
+          <a class="button primary" id="email-button" href="#contact">Contact me</a>
         </div>
 
         <h2 style="margin-top:48px;">More information</h2>
@@ -440,5 +441,5 @@
       if (btn) { btn.href = 'mailto:' + addr; }
     })();
   </script>
-</body>
+<script src="js/balance.js"></script></body>
 </html>

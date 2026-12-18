@@ -110,7 +110,7 @@
     .footer { padding: 26px 24px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--border); }
     .footer-inner { max-width: 1000px; margin: 0 auto; display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
 
-    @media (max-width: 760px) {
+    @media (max-width: 900px) {
       .nav-toggle { display: inline-flex; }
       .nav {
         display: none;
@@ -193,16 +193,17 @@
     }
     body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "Noto Sans JP", "Noto Sans Thai", "Noto Sans Myanmar", "Noto Sans KR", "Noto Sans Devanagari", "Noto Sans Khmer", sans-serif; }
   </style>
+<link rel="stylesheet" href="css/lab.css">
+<link rel="stylesheet" href="css/inner.css">
 </head>
 <body>
   <header class="site-header">
     <div class="header-inner">
-      <a class="logo" href="index.html">奥原 俊 研究室
-        <span>Mie University / Okuhara Laboratory</span></a>
+      <a class="logo" href="index.html">奥原 俊<span>Shun Okuhara</span></a>
       <nav class="nav" aria-label="主要ナビゲーション">
-        <a href="index.html">ホーム</a>
+        
         <a href="index.html#research">研究</a>
-        <a href="index.html#lectures">講演</a>
+        <a href="index.html#activities">活動</a><a href="index.html#lectures">講演テーマ</a>
         <a href="profile.html">プロフィール</a>
         <a href="achievement.html" aria-current="page" style="color:var(--blue);font-weight:700;">業績</a>
         <a class="contact-link" href="index.html#contact">問い合わせ</a>
@@ -256,40 +257,41 @@
     </div>
   </header>
 
-  <main>
+  <main class="archive">
     <section class="page-hero" style="padding:0;border-bottom:none;">
       <div class="page-hero-inner single">
         <div>
           <div class="label">Publications</div>
-          <h1 class="ph-name">業績リスト</h1>
-          <p class="ph-lead">査読付き論文、国際会議発表、国内学会発表、講演、著書・翻訳の一覧です。最新の情報は researchmap にもまとめています。</p>
+          <h1 class="ph-name">研究業績・活動</h1>
+          <p class="ph-lead">論文・学会発表から講演、著書、受賞、学会活動まで、分類ごとに掲載しています。</p>
           <div class="ph-stats">
             <div class="ph-stat"><b>31</b>論文誌（査読付き）</div>
-            <div class="ph-stat"><b>21</b>国際会議（査読付き）</div>
-            <div class="ph-stat"><b>130</b>掲載件数（全体）</div>
+            <div class="ph-stat"><b>24</b>国際会議（査読付き）</div>
+            <div class="ph-stat"><b>180</b>全11分類の掲載件数</div>
           </div>
-          <a class="ph-back" href="index.html">← ホームに戻る</a>
+          <div class="page-links"><a href="index.html#invite">講演・取材のご依頼 ↗</a><a href="profile.html">プロフィール ↗</a></div>
         </div>
       </div>
     </section>
 
     <div class="container pub-layout">
-      <aside class="pub-toc" aria-label="業績の分類">
+      <aside class="pub-toc" aria-label="業績の分類"><button class="expand" aria-expanded="false" aria-controls="categories">業績の分類</button><div id="categories">
         <span class="label">Contents</span>
         <ul>
           <li><a href="#journal-en">英文論文誌（査読付き）<span class="n">19</span></a></li>
           <li><a href="#journal-ja">和文論文誌（査読付き）<span class="n">12</span></a></li>
-          <li><a href="#intl-conf">国際会議（査読付き）<span class="n">21</span></a></li>
+          <li><a href="#intl-conf">国際会議（査読付き）<span class="n">24</span></a></li>
           <li><a href="#nonref">国際会議・ワークショップ等（査読なし）<span class="n">18</span></a></li>
           <li><a href="#domestic">国内学会・シンポジウム発表<span class="n">40</span></a></li>
           <li><a href="#talks">講座・講演<span class="n">15</span></a></li>
           <li><a href="#outreach">出前授業・高校連携<span class="n">2</span></a></li>
           <li><a href="#books">共著書・翻訳・編集<span class="n">3</span></a></li>
           <li><a href="#awards">受賞<span class="n">26</span></a></li>
+          <li><a href="#student-funding">研究室学生の研究費・奨学金<span class="n">4</span></a></li>
           <li><a href="#service">学会・委員活動<span class="n">17</span></a></li>
         </ul>
         <p class="ext">最新情報：<a href="https://researchmap.jp/okuhara_shun" target="_blank" rel="noopener">researchmap</a></p>
-      </aside>
+      </div></aside>
       <div>
       <section class="pub-section" id="journal-en">
         <div class="label">Journal Papers (English)</div>
@@ -336,8 +338,11 @@
       </section>
       <section class="pub-section" id="intl-conf">
         <div class="label">International Conferences (Refereed)</div>
-        <h2>国際会議（査読付き）<span class="count">21件</span></h2>
+        <h2>国際会議（査読付き）<span class="count">24件</span></h2>
         <ol class="pub-list">
+            <li><p class="pub-text"><span class="pub-au">Yota Minoshima, <strong>Shun Okuhara</strong></span> <span class="pub-ti">&ldquo;Personalized Grounding of Music Concepts: Dialogue-Based Query Refinement and Residual Reranking（Kunifuji Award）&rdquo;</span> <span class="pub-ve">The 21st International Conference on Knowledge, Information and Creativity Support Systems (KICSS 2026), Bangkok, Thailand</span></p><span class=pub-year>2026</span></li>
+            <li><p class="pub-text"><span class="pub-au">Shin Sakakibara, <strong>Shun Okuhara</strong></span> <span class="pub-ti">&ldquo;Correlation Analysis of Social Welfare and the Gini Coefficient in Multi-Party Automated Negotiations（Best Student Paper Award）&rdquo;</span> <span class="pub-ve">The 21st International Conference on Knowledge, Information and Creativity Support Systems (KICSS 2026), Bangkok, Thailand</span></p><span class=pub-year>2026</span></li>
+            <li><p class="pub-text"><span class="pub-au">Atharva Chandane, Shruti Jadhav, Shreya Kadge, Pankaj Mishra, <strong>Shun Okuhara</strong></span> <span class="pub-ti">&ldquo;Sequence-to-Sequence Models for Low-Latency Machine Translation in Emergency Communications&rdquo;</span> <span class="pub-ve">The 21st International Conference on Knowledge, Information and Creativity Support Systems (KICSS 2026), Bangkok, Thailand</span></p><span class=pub-year>2026</span></li>
             <li><p class="pub-text"><span class="pub-au"><strong>Shun Okuhara</strong>, Takayuki Ito</span> <span class="pub-ti">&ldquo;Generative Negotiation for Creative Agreements in Multi-Agent Systems&rdquo;</span> <span class="pub-ve">HHAI 2026: The 5th International Conference on Hybrid Human-Artificial Intelligence, Frontiers in Artificial Intelligence and Applications, 423, pp.176-185</span> <a class="pub-doi" href="https://doi.org/10.3233/FAIA260503" target="_blank" rel="noopener">DOI</a></p><span class=pub-year>2026</span></li>
             <li><p class="pub-text"><span class="pub-au">Mohammed Anas Kapadia, Mohammed Maaz Memon, Pankaj Mishra, <strong>Shun Okuhara</strong></span> <span class="pub-ti">&ldquo;An Agentic Hybrid LLM–RAG Framework for Explainable Clinical Decision Support&rdquo;</span> <span class="pub-ve">Proceedings of the 18th International Conference on Agents and Artificial Intelligence (ICAART 2026), Volume 4, Marbella, Spain, pp.3611-3618</span> <a class="pub-doi" href="https://doi.org/10.5220/0014459100004052" target="_blank" rel="noopener">DOI</a></p><span class=pub-year>2026</span></li>
             <li><p class="pub-text"><span class="pub-au"><strong>Shun Okuhara</strong>, Takayuki Ito, Gaozhi Xiao</span> <span class="pub-ti">&ldquo;MBNP: A Multi-bid Protocol for Integrating Matching and Negotiation in Constraint-based Environments&rdquo;</span> <span class="pub-ve">2025 IEEE International Conference on Agentic AI (ICA), pp.36-41</span> <a class="pub-doi" href="https://ieeexplore.ieee.org/document/11352727" target="_blank" rel="noopener">Link</a></p><span class=pub-year>2025</span></li>
@@ -456,7 +461,7 @@
         <div class="label">Outreach</div>
         <h2>出前授業・高校連携<span class="count">2件</span></h2>
         <ol class="pub-list">
-            <li><p class="pub-text"><span class="pub-status">予定</span><span class="pub-ti">「マルチエージェント技術の応用とその展望」</span> <span class="pub-ve">三重県立四日市西高等学校（2年生対象）, 2026.12.17</span></p><span class=pub-year>2026</span></li>
+            <li><p class="pub-text"><span class="pub-ti">「マルチエージェント技術の応用とその展望」</span> <span class="pub-ve">三重県立四日市西高等学校（2年生対象）, 2026.12.17</span></p><span class=pub-year>2026</span></li>
             <li><p class="pub-text"><span class="pub-ti">「学部説明：三重大学工学部の入試制度と学び、進路」</span> <span class="pub-ve">暁高等学校（三重大学進学希望者対象）, 2025.7.15</span></p><span class=pub-year>2025</span></li>
         </ol>
       </section>
@@ -501,6 +506,16 @@
             <li><p class="pub-text"><span class="pub-au"><strong>奥原 俊</strong></span> <span class="pub-ti">会長賞</span> <span class="pub-ve">東海地区電気教育研究会</span></p><span class=pub-year>2004.2</span></li>
         </ol>
       </section>
+      <section class="pub-section" id="student-funding">
+        <div class="label">Student Funding</div>
+        <h2>研究室学生の研究費・奨学金<span class="count">4件</span></h2>
+        <ol class="pub-list">
+            <li><p class="pub-text"><span class="pub-au">下浦 隼矢, 博士前期課程1年</span> <span class="pub-ti">三重大学工学部同窓会 研究支援（研究費支援テーマ）</span> <span class="pub-ve">対象：「高齢者向けレーダー転倒検知に向けたデータセット構築とリアルタイム処理の開発」</span></p><span class=pub-year>2026</span></li>
+            <li><p class="pub-text"><span class="pub-au">于 霄宇（YU XIAOYU）, 博士後期課程</span> <span class="pub-ti">SPRING支援学生</span> <span class="pub-ve">三重大学 博士人材創出プロジェクト「常若」（JST SPRING）</span></p><span class=pub-year>2026</span></li>
+            <li><p class="pub-text"><span class="pub-au">下浦 隼矢, 博士前期課程1年</span> <span class="pub-ti">トビタテ！留学JAPAN 採択</span> <span class="pub-ve">National Research Council Canada（NRC）でのインターンシップ</span></p><span class=pub-year>2026</span></li>
+            <li><p class="pub-text"><span class="pub-au">李 春亭（LI CHUNTING）</span> <span class="pub-ti">ロータリー米山記念奨学会 奨学生</span> <span class="pub-ve">公益財団法人 ロータリー米山記念奨学会</span></p><span class=pub-year>2025</span></li>
+        </ol>
+      </section>
       <section class="pub-section" id="service">
         <div class="label">Academic Service</div>
         <h2>学会・委員活動<span class="count">17件</span></h2>
@@ -530,8 +545,8 @@
 
   <footer class="footer">
     <div class="footer-inner">
-      <div>© 2026 Shun Okuhara, Okuhara Laboratory, Mie University</div>
-      <div><a href="index.html">ホーム</a></div>
+      <div>© 2026 Shun Okuhara</div>
+      <div></div>
     </div>
   </footer>
   <script>
@@ -589,5 +604,16 @@
       document.querySelectorAll('.pub-section').forEach(function (s) { io.observe(s); });
     })();
   </script>
-</body>
+<script>
+  (function(){
+    const toc=document.querySelector('.pub-toc'), button=toc.querySelector('.expand');
+    function toggle(open){
+      button.setAttribute('aria-expanded',String(open));
+      toc.classList.toggle('expanded',open);
+    }
+    button.onclick=()=>toggle(!toc.classList.contains('expanded'));
+    toc.addEventListener('click',e=>{if(e.target.closest('a'))toggle(false)});
+    toc.classList.add('ready');
+  })();
+  </script></body>
 </html>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Okuhara laboratoriyasi | Inson va sunʼiy intellekt hamkorligi, muzokara va konsensus (Mie universiteti)</title>
+  <title>Shun Okuhara | Inson va sunʼiy intellekt hamkorligi, muzokara va konsensus (Mie universiteti)</title>
   <meta name="description" content="Mie universiteti Muhandislik oliy maktabi Okuhara laboratoriyasi. Avtomatlashtirilgan muzokara, koʻp agentli tizimlar, LLM asosidagi qaror qabul qilishni qoʻllab-quvvatlash va inson-AI hamkorligi. Biz xalqaro magistratura va doktorantura talabalarini kutib olamiz. Davlat va tashqi stipendiyalar qoʻllab-quvvatlanadi." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -168,11 +168,12 @@
     .photo-fig img { width: 100%; height: 240px; object-fit: cover; }
     .photo-fig figcaption { padding: 12px 16px; font-size: 14px; color: var(--muted); }
 </style>
+<link rel="stylesheet" href="css/lab.css">
 </head>
-<body>
+<body class="international">
   <header class="site-header">
     <div class="header-inner">
-      <a class="logo" href="uz.html">Okuhara Laboratory<span>Mie universiteti, Muhandislik oliy maktabi</span></a>
+      <a class="logo" href="uz.html">Shun Okuhara<span>Mie University</span></a>
       <nav class="nav" aria-label="Primary">
         <a href="#about">Laboratoriya</a>
         <a href="#research">Tadqiqot</a>
@@ -232,7 +233,7 @@
             <li role="none"><a role="menuitem" href="km.html" lang="km" data-lang="km">ភាសាខ្មែរ</a></li>
           </ul>
       </div>
-    </div>
+    <button class="intl-toggle" aria-label="Menu" aria-expanded="false">☰</button></div>
   </header>
 
   <main id="top">
@@ -241,31 +242,29 @@
         <div>
         <div class="eyebrow">Mie universiteti · Muhandislik oliy maktabi</div>
         <h1>Odamlarga kelishuvga erishishda yordam beradigan sunʼiy intellekt yaratamiz</h1>
-        <p class="hero-lead">Okuhara laboratoriyasi avtomatlashtirilgan muzokara, koʻp agentli tizimlar va LLM asosidagi qaror qabul qilishni qoʻllab-quvvatlashni oʻrganadi. Biz odamlar oʻrniga emas, ular bilan birga ishlaydigan va guruhlarga qaror qabul qilishda yordam beradigan AI yaratamiz.</p>
-        <p class="hero-name">Shun Okuhara, Ph.D.</p>
-        <p class="hero-affil">Mie universiteti Muhandislik oliy maktabi oʻqituvchisi · Nagoya universiteti Ilgʻor tadqiqotlar instituti taklif etilgan tadqiqotchisi</p>
+        <p class="hero-lead">Shun Okuhara avtomatlashtirilgan muzokara, koʻp agentli tizimlar va LLM asosidagi qaror qabul qilishni qoʻllab-quvvatlashni oʻrganadi. Biz odamlar oʻrniga emas, ular bilan birga ishlaydigan va guruhlarga qaror qabul qilishda yordam beradigan AI yaratamiz.</p>
+        
+        
         <div class="hero-actions">
           <a class="button primary" href="#admissions">Laboratoriyaga qoʻshiling</a>
           <a class="button secondary" href="#research">Tadqiqot yoʻnalishlari</a>
         </div>
-        <div class="keyword-row">
-          <span class="tag">Avtomatlashtirilgan muzokara</span>
-          <span class="tag">Koʻp agentli tizimlar</span>
-          <span class="tag">LLM qaror qoʻllab-quvvatlash</span>
-          <span class="tag">Konsensusga erishish</span>
-          <span class="tag">Inson-AI hamkorligi</span>
+        
         </div>
-        </div>
-        <aside class="hero-card" aria-label="Profile photo">
-          <div class="profile-photo"><img src="img/profile-main.jpg" alt="Shun Okuhara" /></div>
-          <p class="photo-caption">Shun Okuhara, Lecturer, Graduate School of Engineering, Mie University</p>
-        </aside>
-      </div>
+        
+      <div class="balance">
+  <div class="print" aria-hidden="true"><div class="disc human">Human</div><div class="disc ai">AI</div></div>
+  <div class="control">
+    <label for="delegate">Muzokaraning qancha qismini sun’iy intellektga topshirasiz?</label>
+    <div class="track"><span>Inson</span><input id="delegate" type="range" min="0" max="2" value="1" aria-valuetext="Sun’iy intellekt bitim taklif qiladi, inson qaror qiladi." data-steps="Inson muzokara olib boradi va qaror qiladi.|Sun’iy intellekt bitim taklif qiladi, inson qaror qiladi.|Sun’iy intellekt inson belgilagan chegaralarda muzokara olib boradi va kelishadi."><span>Sun’iy intellekt</span></div>
+    <output for="delegate">Sun’iy intellekt bitim taklif qiladi, inson qaror qiladi.</output>
+  </div>
+</div></div>
     </section>
 
     <section id="about" class="about">
       <div class="wrap">
-        <div class="about-text">
+        <div class="pi"><img src="img/profile-main.jpg" alt="Shun Okuhara" /><div><p class="hero-name">Shun Okuhara, Ph.D.</p><p class="hero-affil">Mie universiteti Muhandislik oliy maktabi oʻqituvchisi · Nagoya universiteti Ilgʻor tadqiqotlar instituti taklif etilgan tadqiqotchisi</p></div></div><div class="about-text">
           <h2>Laboratoriya haqida</h2>
           <p>Laboratoriyaga Mie universiteti Muhandislik oliy maktabi oʻqituvchisi va Nagoya universiteti Ilgʻor tadqiqotlar instituti taklif etilgan tadqiqotchisi Shun Okuhara rahbarlik qiladi. U 2020-yilda Nagoya texnologiya institutida muhandislik boʻyicha Ph.D. darajasini olgan va Kanadadagi Carleton universitetida taklif etilgan professor boʻlgan.</p>
           <p class="collab">Doimiy hamkorlar orasida Takayuki Ito (Kyoto universiteti), Rafik Hadfi va Mark Klein (MIT) bor. Laboratoriya Kanada bilan ham tadqiqot aloqalarini saqlab turadi. Shun Okuhara Monrealda McGill universiteti va Mila ishtirokidagi qoʻshma seminarda taklif etilgan maʼruza oʻqigan. Bundan tashqari, laboratoriya Kanada Milliy tadqiqot kengashi bilan tadqiqot almashinuvini rivojlantirmoqda, bunga talabalarning tadqiqot tashriflari va Okuharaning taklif etilgan tadqiqotchi sifatidagi turishi kiradi.</p>
@@ -285,7 +284,13 @@
           <div class="card"><h3>Tushuntiriladigan, insonga yoʻnaltirilgan AI</h3><p>AI mulohazasini tushunarli saqlaydigan, shunda yakuniy qaror inson nazoratida qoladigan usullar.</p></div>
         </div>
         <p class="apply-note">Qoʻllanishlar taʼlim, sogʻliqni saqlash va keksalarni qoʻllab-quvvatlash, hamda AI for Science sohalarini qamrab oladi. Agar qiziqishingiz shunga yaqin boʻlsa, suhbatlashishdan mamnun boʻlamiz.</p>
-      </div>
+      <div class="keyword-row">
+          <span class="tag">Avtomatlashtirilgan muzokara</span>
+          <span class="tag">Koʻp agentli tizimlar</span>
+          <span class="tag">LLM qaror qoʻllab-quvvatlash</span>
+          <span class="tag">Konsensusga erishish</span>
+          <span class="tag">Inson-AI hamkorligi</span>
+        </div></div>
     </section>
 
     <section id="talks">
@@ -440,5 +445,5 @@
       if (btn) { btn.href = 'mailto:' + addr; }
     })();
   </script>
-</body>
+<script src="js/balance.js"></script></body>
 </html>

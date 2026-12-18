@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>오쿠하라 연구실 | 인간-AI 협업, 협상과 합의 (미에 대학)</title>
-  <meta name="description" content="오쿠하라 연구실, 미에 대학 공학연구과. 자동 협상, 멀티에이전트 시스템, LLM 기반 의사결정 지원, 인간-AI 협업을 연구합니다. 외국인 석·박사 과정 학생을 환영합니다. 정부 및 외부 장학금을 지원합니다." />
+  <title>Shun Okuhara | 인간-AI 협업, 협상과 합의 (미에 대학)</title>
+  <meta name="description" content="Shun Okuhara, 미에 대학 공학연구과. 자동 협상, 멀티에이전트 시스템, LLM 기반 의사결정 지원, 인간-AI 협업을 연구합니다. 외국인 석·박사 과정 학생을 환영합니다. 정부 및 외부 장학금을 지원합니다." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600&family=Noto+Sans+Myanmar:wght@400;600&family=Noto+Sans+KR:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Khmer:wght@400;600&display=swap" rel="stylesheet" />
@@ -168,11 +168,12 @@
     .photo-fig img { width: 100%; height: 240px; object-fit: cover; }
     .photo-fig figcaption { padding: 12px 16px; font-size: 14px; color: var(--muted); }
 </style>
+<link rel="stylesheet" href="css/lab.css">
 </head>
-<body>
+<body class="international">
   <header class="site-header">
     <div class="header-inner">
-      <a class="logo" href="ko.html">Okuhara Laboratory<span>미에 대학 공학연구과</span></a>
+      <a class="logo" href="ko.html">Shun Okuhara<span>Mie University</span></a>
       <nav class="nav" aria-label="Primary">
         <a href="#about">연구실</a>
         <a href="#research">연구</a>
@@ -232,7 +233,7 @@
             <li role="none"><a role="menuitem" href="km.html" lang="km" data-lang="km">ភាសាខ្មែរ</a></li>
           </ul>
       </div>
-    </div>
+    <button class="intl-toggle" aria-label="Menu" aria-expanded="false">☰</button></div>
   </header>
 
   <main id="top">
@@ -241,31 +242,29 @@
         <div>
         <div class="eyebrow">미에 대학 · 공학연구과</div>
         <h1>사람들이 합의에 이르도록 돕는 AI를 만듭니다</h1>
-        <p class="hero-lead">오쿠하라 연구실은 자동 협상, 멀티에이전트 시스템, LLM 기반 의사결정 지원을 연구합니다. 우리는 사람을 대신해 결정하지 않고, 사람과 함께 일하며 집단이 스스로 결정하도록 돕는 AI를 설계합니다.</p>
-        <p class="hero-name">오쿠하라 슌 (Shun Okuhara), Ph.D.</p>
-        <p class="hero-affil">미에 대학 공학연구과 강사 · 나고야 대학 고등연구원 초빙연구원</p>
+        <p class="hero-lead">Shun Okuhara는 자동 협상, 멀티에이전트 시스템, LLM 기반 의사결정 지원을 연구합니다. 우리는 사람을 대신해 결정하지 않고, 사람과 함께 일하며 집단이 스스로 결정하도록 돕는 AI를 설계합니다.</p>
+        
+        
         <div class="hero-actions">
           <a class="button primary" href="#admissions">연구실 합류</a>
           <a class="button secondary" href="#research">연구 주제</a>
         </div>
-        <div class="keyword-row">
-          <span class="tag">자동 협상</span>
-          <span class="tag">멀티에이전트 시스템</span>
-          <span class="tag">LLM 의사결정 지원</span>
-          <span class="tag">합의 형성</span>
-          <span class="tag">인간-AI 협업</span>
+        
         </div>
-        </div>
-        <aside class="hero-card" aria-label="Profile photo">
-          <div class="profile-photo"><img src="img/profile-main.jpg" alt="Shun Okuhara" /></div>
-          <p class="photo-caption">Shun Okuhara, Lecturer, Graduate School of Engineering, Mie University</p>
-        </aside>
-      </div>
+        
+      <div class="balance">
+  <div class="print" aria-hidden="true"><div class="disc human">Human</div><div class="disc ai">AI</div></div>
+  <div class="control">
+    <label for="delegate">협상을 어디까지 AI에 맡기시겠습니까?</label>
+    <div class="track"><span>사람 주도</span><input id="delegate" type="range" min="0" max="2" value="1" aria-valuetext="AI가 합의안을 만들고 사람이 최종 결정합니다." data-steps="사람이 협상하고 결정합니다.|AI가 합의안을 만들고 사람이 최종 결정합니다.|AI가 사람이 정한 범위에서 협상하고 합의합니다."><span>AI 주도</span></div>
+    <output for="delegate">AI가 합의안을 만들고 사람이 최종 결정합니다.</output>
+  </div>
+</div></div>
     </section>
 
     <section id="about" class="about">
       <div class="wrap">
-        <div class="about-text">
+        <div class="pi"><img src="img/profile-main.jpg" alt="Shun Okuhara" /><div><p class="hero-name">오쿠하라 슌 (Shun Okuhara), Ph.D.</p><p class="hero-affil">미에 대학 공학연구과 강사 · 나고야 대학 고등연구원 초빙연구원</p></div></div><div class="about-text">
           <h2>연구실 소개</h2>
           <p>연구실은 미에 대학 공학연구과 강사이자 나고야 대학 고등연구원 초빙연구원인 오쿠하라 슌이 이끌고 있습니다. 그는 2020년 나고야 공업대학에서 공학 박사 학위를 받았으며, 캐나다 칼턴 대학에서 초빙교수를 역임했습니다.</p>
           <p class="collab">주요 공동 연구자로는 이토 다카유키(교토 대학), Rafik Hadfi, Mark Klein(MIT) 등이 있습니다. 연구실은 캐나다와도 연구 교류를 이어가고 있습니다. 오쿠하라 슌은 몬트리올에서 McGill 대학과 Mila가 공동 개최한 세미나에서 초청 강연을 했습니다. 또한 연구실은 캐나다 국립연구위원회(NRC)와 학생 연구 방문 및 오쿠하라의 초빙연구원 체류를 포함한 연구 교류를 발전시키고 있습니다.</p>
@@ -285,7 +284,13 @@
           <div class="card"><h3>설명 가능한 인간 중심 AI</h3><p>AI의 추론을 이해할 수 있게 유지하여 최종 결정의 주도권을 사람이 갖도록 하는 방법.</p></div>
         </div>
         <p class="apply-note">응용 분야는 교육, 의료·고령자 지원, 그리고 AI for Science에 걸쳐 있습니다. 관심사가 이와 가깝다면 기꺼이 이야기 나누겠습니다.</p>
-      </div>
+      <div class="keyword-row">
+          <span class="tag">자동 협상</span>
+          <span class="tag">멀티에이전트 시스템</span>
+          <span class="tag">LLM 의사결정 지원</span>
+          <span class="tag">합의 형성</span>
+          <span class="tag">인간-AI 협업</span>
+        </div></div>
     </section>
 
     <section id="talks">
@@ -440,5 +445,5 @@
       if (btn) { btn.href = 'mailto:' + addr; }
     })();
   </script>
-</body>
+<script src="js/balance.js"></script></body>
 </html>

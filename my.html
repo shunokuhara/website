@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Okuhara Laboratory | လူနှင့် AI ပူးပေါင်းဆောင်ရွက်မှု၊ ညှိနှိုင်းမှုနှင့် သဘောတူညီချက် (Mie တက္ကသိုလ်)</title>
+  <title>Shun Okuhara | လူနှင့် AI ပူးပေါင်းဆောင်ရွက်မှု၊ ညှိနှိုင်းမှုနှင့် သဘောတူညီချက် (Mie တက္ကသိုလ်)</title>
   <meta name="description" content="Mie တက္ကသိုလ် အင်ဂျင်နီယာ ဘွဲ့လွန်ကျောင်း Okuhara Laboratory။ အလိုအလျောက်ညှိနှိုင်းမှု၊ multi-agent စနစ်များ၊ LLM အခြေပြု ဆုံးဖြတ်ချက်ပံ့ပိုးမှုနှင့် လူ-AI ပူးပေါင်းဆောင်ရွက်မှုကို သုတေသနပြုသည်။ နိုင်ငံတကာ မဟာဘွဲ့နှင့် ပါရဂူဘွဲ့ ကျောင်းသားများကို ကြိုဆိုသည်။ အစိုးရနှင့် ပြင်ပ ပညာသင်ဆုများ ပံ့ပိုးသည်။" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -168,11 +168,12 @@
     .photo-fig img { width: 100%; height: 240px; object-fit: cover; }
     .photo-fig figcaption { padding: 12px 16px; font-size: 14px; color: var(--muted); }
 </style>
+<link rel="stylesheet" href="css/lab.css">
 </head>
-<body>
+<body class="international">
   <header class="site-header">
     <div class="header-inner">
-      <a class="logo" href="my.html">Okuhara Laboratory<span>Mie တက္ကသိုလ်၊ အင်ဂျင်နီယာ ဘွဲ့လွန်ကျောင်း</span></a>
+      <a class="logo" href="my.html">Shun Okuhara<span>Mie University</span></a>
       <nav class="nav" aria-label="Primary">
         <a href="#about">ဓာတ်ခွဲခန်းနှင့် ဆရာ</a>
         <a href="#research">သုတေသန</a>
@@ -232,7 +233,7 @@
             <li role="none"><a role="menuitem" href="km.html" lang="km" data-lang="km">ភាសាខ្មែរ</a></li>
           </ul>
       </div>
-    </div>
+    <button class="intl-toggle" aria-label="Menu" aria-expanded="false">☰</button></div>
   </header>
   <div class="mt-bar">ဤစာမျက်နှာသည် စက်ကူညီ ဘာသာပြန်ဖြစ်သည်။ တိကျသော အချက်အလက်အတွက် အင်္ဂလိပ်ဗားရှင်းကို ကြည့်ပါ။ <a href="en.html">English</a></div>
   <main id="top">
@@ -241,31 +242,29 @@
         <div>
         <div class="eyebrow">Mie တက္ကသိုလ် · အင်ဂျင်နီယာ ဘွဲ့လွန်ကျောင်း</div>
         <h1>လူတွေ သဘောတူညီချက် ရရှိအောင် ကူညီပေးသော AI ကို တည်ဆောက်ခြင်း</h1>
-        <p class="hero-lead">Okuhara Laboratory သည် အလိုအလျောက်ညှိနှိုင်းမှု၊ multi-agent စနစ်များနှင့် LLM အခြေပြု ဆုံးဖြတ်ချက်ပံ့ပိုးမှုကို သုတေသနပြုသည်။ ကျွန်ုပ်တို့သည် လူများကိုယ်စား ဆုံးဖြတ်ပေးခြင်းထက် လူများနှင့်အတူ လုပ်ဆောင်ကာ အဖွဲ့လိုက် ဆုံးဖြတ်ရာတွင် ကူညီသော AI ကို ဒီဇိုင်းဆွဲသည်။</p>
-        <p class="hero-name">Shun Okuhara, Ph.D.</p>
-        <p class="hero-affil">ကထိက၊ အင်ဂျင်နီယာ ဘွဲ့လွန်ကျောင်း၊ Mie တက္ကသိုလ် · ဧည့်သုတေသီ၊ Institute for Advanced Research, Nagoya တက္ကသိုလ်</p>
+        <p class="hero-lead">Shun Okuhara သည် အလိုအလျောက်ညှိနှိုင်းမှု၊ multi-agent စနစ်များနှင့် LLM အခြေပြု ဆုံးဖြတ်ချက်ပံ့ပိုးမှုကို သုတေသနပြုသည်။ ကျွန်ုပ်တို့သည် လူများကိုယ်စား ဆုံးဖြတ်ပေးခြင်းထက် လူများနှင့်အတူ လုပ်ဆောင်ကာ အဖွဲ့လိုက် ဆုံးဖြတ်ရာတွင် ကူညီသော AI ကို ဒီဇိုင်းဆွဲသည်။</p>
+        
+        
         <div class="hero-actions">
           <a class="button primary" href="#admissions">ဓာတ်ခွဲခန်းသို့ ဝင်ရောက်ရန်</a>
           <a class="button secondary" href="#research">သုတေသနခေါင်းစဉ်များ</a>
         </div>
-        <div class="keyword-row">
-          <span class="tag">အလိုအလျောက် ညှိနှိုင်းမှု</span>
-          <span class="tag">Multi-agent စနစ်များ</span>
-          <span class="tag">LLM ဆုံးဖြတ်ချက် ပံ့ပိုးမှု</span>
-          <span class="tag">သဘောတူညီချက် တည်ဆောက်ခြင်း</span>
-          <span class="tag">လူ-AI ပူးပေါင်းဆောင်ရွက်မှု</span>
+        
         </div>
-        </div>
-        <aside class="hero-card" aria-label="Profile photo">
-          <div class="profile-photo"><img src="img/profile-main.jpg" alt="Shun Okuhara" /></div>
-          <p class="photo-caption">Shun Okuhara, Lecturer, Graduate School of Engineering, Mie University</p>
-        </aside>
-      </div>
+        
+      <div class="balance">
+  <div class="print" aria-hidden="true"><div class="disc human">Human</div><div class="disc ai">AI</div></div>
+  <div class="control">
+    <label for="delegate">ညှိနှိုင်းမှုကို AI အား ဘယ်လောက်အထိ လွှဲမလဲ။</label>
+    <div class="track"><span>လူ</span><input id="delegate" type="range" min="0" max="2" value="1" aria-valuetext="AI က သဘောတူညီချက် မူကြမ်းရေးပြီး လူက ဆုံးဖြတ်သည်။" data-steps="လူက ညှိနှိုင်းပြီး ဆုံးဖြတ်သည်။|AI က သဘောတူညီချက် မူကြမ်းရေးပြီး လူက ဆုံးဖြတ်သည်။|လူသတ်မှတ်ထားသော ဘောင်အတွင်း AI က ညှိနှိုင်းပြီး သဘောတူသည်။"><span>AI</span></div>
+    <output for="delegate">AI က သဘောတူညီချက် မူကြမ်းရေးပြီး လူက ဆုံးဖြတ်သည်။</output>
+  </div>
+</div></div>
     </section>
 
     <section id="about" class="about">
       <div class="wrap">
-        <div class="about-text">
+        <div class="pi"><img src="img/profile-main.jpg" alt="Shun Okuhara" /><div><p class="hero-name">Shun Okuhara, Ph.D.</p><p class="hero-affil">ကထိက၊ အင်ဂျင်နီယာ ဘွဲ့လွန်ကျောင်း၊ Mie တက္ကသိုလ် · ဧည့်သုတေသီ၊ Institute for Advanced Research, Nagoya တက္ကသိုလ်</p></div></div><div class="about-text">
           <h2>ဓာတ်ခွဲခန်းအကြောင်း</h2>
           <p>ဤဓာတ်ခွဲခန်းကို Mie တက္ကသိုလ် အင်ဂျင်နီယာ ဘွဲ့လွန်ကျောင်း ကထိကနှင့် Nagoya တက္ကသိုလ် Institute for Advanced Research ဧည့်သုတေသီ Shun Okuhara က ဦးဆောင်သည်။ ၎င်းသည် ၂၀၂၀ ခုနှစ်တွင် Nagoya Institute of Technology မှ အင်ဂျင်နီယာ ပါရဂူဘွဲ့ ရရှိခဲ့ပြီး ကနေဒါနိုင်ငံ Carleton တက္ကသိုလ်တွင် ဧည့်ပါမောက္ခအဖြစ် ဆောင်ရွက်ခဲ့သည်။</p>
           <p class="collab">ပုံမှန် ပူးပေါင်းဆောင်ရွက်သူများတွင် Takayuki Ito (ကျိုတိုတက္ကသိုလ်)၊ Rafik Hadfi နှင့် Mark Klein (MIT) ပါဝင်သည်။ ဓာတ်ခွဲခန်းသည် ကနေဒါနှင့်လည်း သုတေသန ဆက်နွှယ်မှု ထိန်းသိမ်းထားသည်။ Shun Okuhara သည် မွန်ထရီအော်လ်ရှိ McGill University နှင့် Mila ပူးတွဲကျင်းပသော ဆွေးနွေးပွဲတွင် ဖိတ်ကြားခံ ဟောပြောချက် ပြုလုပ်ခဲ့သည်။ ထို့အပြင် ဓာတ်ခွဲခန်းသည် National Research Council of Canada နှင့် သုတေသန ဖလှယ်မှုကို တိုးချဲ့နေပြီး၊ ကျောင်းသားများ၏ သုတေသန လည်ပတ်မှုနှင့် Okuhara ၏ ဧည့်သည် သုတေသနပညာရှင်အဖြစ် နေထိုင်မှုတို့ ပါဝင်သည်။</p>
@@ -285,7 +284,13 @@
           <div class="card"><h3>ရှင်းပြနိုင်ပြီး လူသားဗဟိုပြု AI</h3><p>AI ၏ ကျိုးကြောင်းဆင်ခြင်မှုကို နားလည်နိုင်အောင် ထိန်းသိမ်းကာ နောက်ဆုံးဆုံးဖြတ်ချက်ကို လူက ဆက်လက် ကိုင်တွယ်နိုင်စေသော နည်းလမ်းများ။</p></div>
         </div>
         <p class="apply-note">အသုံးချမှုများသည် ပညာရေး၊ ကျန်းမာရေးနှင့် သက်ကြီးပံ့ပိုးမှု၊ AI for Science အထိ ကျယ်ပြန့်သည်။ သင့်စိတ်ဝင်စားမှု အနီးစပ်ဆုံးဖြစ်ပါက ဆွေးနွေးရန် ဝမ်းမြောက်ပါသည်။</p>
-      </div>
+      <div class="keyword-row">
+          <span class="tag">အလိုအလျောက် ညှိနှိုင်းမှု</span>
+          <span class="tag">Multi-agent စနစ်များ</span>
+          <span class="tag">LLM ဆုံးဖြတ်ချက် ပံ့ပိုးမှု</span>
+          <span class="tag">သဘောတူညီချက် တည်ဆောက်ခြင်း</span>
+          <span class="tag">လူ-AI ပူးပေါင်းဆောင်ရွက်မှု</span>
+        </div></div>
     </section>
 
     <section id="talks">
@@ -440,5 +445,5 @@
       if (btn) { btn.href = 'mailto:' + addr; }
     })();
   </script>
-</body>
+<script src="js/balance.js"></script></body>
 </html>

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Laboratorio Okuhara | Colaboración humano-IA, negociación y consenso (Universidad de Mie)</title>
-  <meta name="description" content="Laboratorio Okuhara, Escuela de Posgrado de Ingeniería, Universidad de Mie. Negociación automatizada, sistemas multiagente, apoyo a la toma de decisiones basado en LLM y colaboración humano-IA. Recibimos estudiantes internacionales de máster y doctorado. Se apoyan becas gubernamentales y externas." />
+  <title>Shun Okuhara | Colaboración humano-IA, negociación y consenso (Universidad de Mie)</title>
+  <meta name="description" content="Shun Okuhara, Escuela de Posgrado de Ingeniería, Universidad de Mie. Negociación automatizada, sistemas multiagente, apoyo a la toma de decisiones basado en LLM y colaboración humano-IA. Recibimos estudiantes internacionales de máster y doctorado. Se apoyan becas gubernamentales y externas." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600&family=Noto+Sans+Myanmar:wght@400;600&family=Noto+Sans+KR:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Khmer:wght@400;600&display=swap" rel="stylesheet" />
@@ -168,11 +168,12 @@
     .photo-fig img { width: 100%; height: 240px; object-fit: cover; }
     .photo-fig figcaption { padding: 12px 16px; font-size: 14px; color: var(--muted); }
 </style>
+<link rel="stylesheet" href="css/lab.css">
 </head>
-<body>
+<body class="international">
   <header class="site-header">
     <div class="header-inner">
-      <a class="logo" href="es.html">Okuhara Laboratory<span>Universidad de Mie, Escuela de Posgrado de Ingeniería</span></a>
+      <a class="logo" href="es.html">Shun Okuhara<span>Mie University</span></a>
       <nav class="nav" aria-label="Primary">
         <a href="#about">Laboratorio</a>
         <a href="#research">Investigación</a>
@@ -232,7 +233,7 @@
             <li role="none"><a role="menuitem" href="km.html" lang="km" data-lang="km">ភាសាខ្មែរ</a></li>
           </ul>
       </div>
-    </div>
+    <button class="intl-toggle" aria-label="Menu" aria-expanded="false">☰</button></div>
   </header>
 
   <main id="top">
@@ -241,31 +242,29 @@
         <div>
         <div class="eyebrow">Universidad de Mie · Escuela de Posgrado de Ingeniería</div>
         <h1>Creamos IA que ayuda a las personas a llegar a acuerdos</h1>
-        <p class="hero-lead">El Laboratorio Okuhara estudia la negociación automatizada, los sistemas multiagente y el apoyo a la toma de decisiones basado en LLM. Diseñamos IA que trabaja junto a las personas y ayuda a los grupos a decidir, en lugar de decidir por ellos.</p>
-        <p class="hero-name">Shun Okuhara, Ph.D.</p>
-        <p class="hero-affil">Profesor, Escuela de Posgrado de Ingeniería, Universidad de Mie · Investigador visitante, Instituto de Investigación Avanzada, Universidad de Nagoya</p>
+        <p class="hero-lead">Shun Okuhara estudia la negociación automatizada, los sistemas multiagente y el apoyo a la toma de decisiones basado en LLM. Diseñamos IA que trabaja junto a las personas y ayuda a los grupos a decidir, en lugar de decidir por ellos.</p>
+        
+        
         <div class="hero-actions">
           <a class="button primary" href="#admissions">Unirse al laboratorio</a>
           <a class="button secondary" href="#research">Temas de investigación</a>
         </div>
-        <div class="keyword-row">
-          <span class="tag">Negociación automatizada</span>
-          <span class="tag">Sistemas multiagente</span>
-          <span class="tag">Decisiones con LLM</span>
-          <span class="tag">Búsqueda de consenso</span>
-          <span class="tag">Colaboración humano-IA</span>
+        
         </div>
-        </div>
-        <aside class="hero-card" aria-label="Profile photo">
-          <div class="profile-photo"><img src="img/profile-main.jpg" alt="Shun Okuhara" /></div>
-          <p class="photo-caption">Shun Okuhara, Lecturer, Graduate School of Engineering, Mie University</p>
-        </aside>
-      </div>
+        
+      <div class="balance">
+  <div class="print" aria-hidden="true"><div class="disc human">Human</div><div class="disc ai">AI</div></div>
+  <div class="control">
+    <label for="delegate">¿Cuánto delegarías en la IA al negociar?</label>
+    <div class="track"><span>Persona</span><input id="delegate" type="range" min="0" max="2" value="1" aria-valuetext="La IA propone un acuerdo y la persona decide." data-steps="La persona negocia y decide.|La IA propone un acuerdo y la persona decide.|La IA negocia y acuerda dentro de los límites fijados por la persona."><span>IA</span></div>
+    <output for="delegate">La IA propone un acuerdo y la persona decide.</output>
+  </div>
+</div></div>
     </section>
 
     <section id="about" class="about">
       <div class="wrap">
-        <div class="about-text">
+        <div class="pi"><img src="img/profile-main.jpg" alt="Shun Okuhara" /><div><p class="hero-name">Shun Okuhara, Ph.D.</p><p class="hero-affil">Profesor, Escuela de Posgrado de Ingeniería, Universidad de Mie · Investigador visitante, Instituto de Investigación Avanzada, Universidad de Nagoya</p></div></div><div class="about-text">
           <h2>Sobre el laboratorio</h2>
           <p>El laboratorio está dirigido por Shun Okuhara, profesor de la Escuela de Posgrado de Ingeniería de la Universidad de Mie e investigador visitante del Instituto de Investigación Avanzada de la Universidad de Nagoya. Obtuvo su doctorado en Ingeniería en el Instituto Tecnológico de Nagoya en 2020 y fue profesor visitante en la Universidad de Carleton, en Canadá.</p>
           <p class="collab">Entre sus colaboradores habituales figuran Takayuki Ito (Universidad de Kioto), Rafik Hadfi y Mark Klein (MIT). El laboratorio también mantiene vínculos de investigación con Canadá. Shun Okuhara impartió una charla invitada en un seminario conjunto en el que participaron la Universidad McGill y Mila en Montreal. Además, el laboratorio está desarrollando intercambio de investigación con el Consejo Nacional de Investigación de Canadá, que incluye visitas de investigación de estudiantes y la estancia de Okuhara como investigador visitante.</p>
@@ -285,7 +284,13 @@
           <div class="card"><h3>IA explicable y centrada en las personas</h3><p>Métodos que mantienen comprensible el razonamiento de la IA, para que la persona conserve el control de la decisión final.</p></div>
         </div>
         <p class="apply-note">Las aplicaciones abarcan la educación, la atención sanitaria y el apoyo a las personas mayores, y AI for Science. Si tu interés se acerca a estos temas, estaremos encantados de conversar.</p>
-      </div>
+      <div class="keyword-row">
+          <span class="tag">Negociación automatizada</span>
+          <span class="tag">Sistemas multiagente</span>
+          <span class="tag">Decisiones con LLM</span>
+          <span class="tag">Búsqueda de consenso</span>
+          <span class="tag">Colaboración humano-IA</span>
+        </div></div>
     </section>
 
     <section id="talks">
@@ -440,5 +445,5 @@
       if (btn) { btn.href = 'mailto:' + addr; }
     })();
   </script>
-</body>
+<script src="js/balance.js"></script></body>
 </html>

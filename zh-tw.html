@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>奧原研究室 | 人類與AI協作、協商與共識（三重大學）</title>
+  <title>Shun Okuhara | 人類與AI協作、協商與共識（三重大學）</title>
   <meta name="description" content="三重大學工學研究科 奧原研究室。自動協商、多智能體系統、以LLM為基礎的決策支援，以及人類與AI協作。我們歡迎外國碩士與博士生。支援政府及外部獎學金。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -168,11 +168,12 @@
     .photo-fig img { width: 100%; height: 240px; object-fit: cover; }
     .photo-fig figcaption { padding: 12px 16px; font-size: 14px; color: var(--muted); }
 </style>
+<link rel="stylesheet" href="css/lab.css">
 </head>
-<body>
+<body class="international">
   <header class="site-header">
     <div class="header-inner">
-      <a class="logo" href="zh-tw.html">Okuhara Laboratory<span>三重大學 工學研究科</span></a>
+      <a class="logo" href="zh-tw.html">Shun Okuhara<span>Mie University</span></a>
       <nav class="nav" aria-label="Primary">
         <a href="#about">研究室</a>
         <a href="#research">研究</a>
@@ -232,7 +233,7 @@
             <li role="none"><a role="menuitem" href="km.html" lang="km" data-lang="km">ភាសាខ្មែរ</a></li>
           </ul>
       </div>
-    </div>
+    <button class="intl-toggle" aria-label="Menu" aria-expanded="false">☰</button></div>
   </header>
 
   <main id="top">
@@ -241,31 +242,29 @@
         <div>
         <div class="eyebrow">三重大學 · 工學研究科</div>
         <h1>打造協助人們達成共識的AI</h1>
-        <p class="hero-lead">奧原研究室研究自動協商、多智能體系統，以及以LLM為基礎的決策支援。我們設計與人協作、協助群體自行決策（而非替人決策）的AI。</p>
-        <p class="hero-name">奧原俊（Shun Okuhara），Ph.D.</p>
-        <p class="hero-affil">三重大學 工學研究科 講師 · 名古屋大學 高等研究院 招聘研究員</p>
+        <p class="hero-lead">Shun Okuhara研究自動協商、多智能體系統，以及以LLM為基礎的決策支援。我們設計與人協作、協助群體自行決策（而非替人決策）的AI。</p>
+        
+        
         <div class="hero-actions">
           <a class="button primary" href="#admissions">加入研究室</a>
           <a class="button secondary" href="#research">研究主題</a>
         </div>
-        <div class="keyword-row">
-          <span class="tag">自動協商</span>
-          <span class="tag">多智能體系統</span>
-          <span class="tag">LLM決策支援</span>
-          <span class="tag">共識形成</span>
-          <span class="tag">人類與AI協作</span>
+        
         </div>
-        </div>
-        <aside class="hero-card" aria-label="Profile photo">
-          <div class="profile-photo"><img src="img/profile-main.jpg" alt="Shun Okuhara" /></div>
-          <p class="photo-caption">Shun Okuhara, Lecturer, Graduate School of Engineering, Mie University</p>
-        </aside>
-      </div>
+        
+      <div class="balance">
+  <div class="print" aria-hidden="true"><div class="disc human">Human</div><div class="disc ai">AI</div></div>
+  <div class="control">
+    <label for="delegate">你會把多少談判工作交給AI？</label>
+    <div class="track"><span>人主導</span><input id="delegate" type="range" min="0" max="2" value="1" aria-valuetext="AI擬定協議，由人作出最終決定。" data-steps="人負責談判並作出決定。|AI擬定協議，由人作出最終決定。|AI在人的授權範圍內談判並達成協議。"><span>AI主導</span></div>
+    <output for="delegate">AI擬定協議，由人作出最終決定。</output>
+  </div>
+</div></div>
     </section>
 
     <section id="about" class="about">
       <div class="wrap">
-        <div class="about-text">
+        <div class="pi"><img src="img/profile-main.jpg" alt="Shun Okuhara" /><div><p class="hero-name">奧原俊（Shun Okuhara），Ph.D.</p><p class="hero-affil">三重大學 工學研究科 講師 · 名古屋大學 高等研究院 招聘研究員</p></div></div><div class="about-text">
           <h2>關於研究室</h2>
           <p>本研究室由三重大學工學研究科講師、名古屋大學高等研究院招聘研究員奧原俊主持。他於2020年取得名古屋工業大學工學博士學位，並曾任加拿大卡爾頓大學（Carleton University）客座教授。</p>
           <p class="collab">經常合作的研究者包括伊藤孝行（京都大學）、Rafik Hadfi 與 Mark Klein（MIT）。本研究室也與加拿大保持研究聯繫。奧原俊曾在蒙特婁由麥吉爾大學（McGill University）與 Mila 共同舉辦的研討會上發表受邀演講。此外，本研究室正與加拿大國家研究委員會（NRC）發展研究交流，包括學生的研究訪問以及奧原以客座研究員身分的駐留。</p>
@@ -285,7 +284,13 @@
           <div class="card"><h3>可解釋、以人為本的AI</h3><p>讓AI的推理保持可理解，使最終決策仍由人掌握的方法。</p></div>
         </div>
         <p class="apply-note">應用涵蓋教育、醫療與高齡者支援，以及 AI for Science。若你的興趣與此相近，歡迎與我們聊聊。</p>
-      </div>
+      <div class="keyword-row">
+          <span class="tag">自動協商</span>
+          <span class="tag">多智能體系統</span>
+          <span class="tag">LLM決策支援</span>
+          <span class="tag">共識形成</span>
+          <span class="tag">人類與AI協作</span>
+        </div></div>
     </section>
 
     <section id="talks">
@@ -440,5 +445,5 @@
       if (btn) { btn.href = 'mailto:' + addr; }
     })();
   </script>
-</body>
+<script src="js/balance.js"></script></body>
 </html>

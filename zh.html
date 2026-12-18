@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>奥原实验室 | 人机协作、谈判与共识（三重大学）</title>
+  <title>Shun Okuhara | 人机协作、谈判与共识（三重大学）</title>
   <meta name="description" content="三重大学工学研究科 奥原实验室。研究自动谈判、多智能体系统、基于大语言模型的决策支持与人机协作。欢迎国际硕士与博士研究生，支持政府及外部奖学金。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -168,11 +168,12 @@
     .photo-fig img { width: 100%; height: 240px; object-fit: cover; }
     .photo-fig figcaption { padding: 12px 16px; font-size: 14px; color: var(--muted); }
 </style>
+<link rel="stylesheet" href="css/lab.css">
 </head>
-<body>
+<body class="international">
   <header class="site-header">
     <div class="header-inner">
-      <a class="logo" href="zh.html">奥原实验室<span>三重大学 工学研究科</span></a>
+      <a class="logo" href="zh.html">Shun Okuhara<span>Mie University</span></a>
       <nav class="nav" aria-label="Primary">
         <a href="#about">实验室与导师</a>
         <a href="#research">研究</a>
@@ -232,7 +233,7 @@
             <li role="none"><a role="menuitem" href="km.html" lang="km" data-lang="km">ភាសាខ្មែរ</a></li>
           </ul>
       </div>
-    </div>
+    <button class="intl-toggle" aria-label="Menu" aria-expanded="false">☰</button></div>
   </header>
   <div class="mt-bar">本页面为机器辅助翻译，准确信息请以英文版为准。 <a href="en.html">English</a></div>
   <main id="top">
@@ -241,31 +242,29 @@
         <div>
         <div class="eyebrow">三重大学 · 工学研究科</div>
         <h1>打造帮助人们达成共识的人工智能</h1>
-        <p class="hero-lead">奥原实验室研究自动谈判、多智能体系统以及基于大语言模型的决策支持。我们设计与人协作的人工智能，帮助群体做出决策，而不是替人决策。</p>
-        <p class="hero-name">奥原 俊 博士（Shun Okuhara）</p>
-        <p class="hero-affil">三重大学 工学研究科 讲师 · 名古屋大学 高等研究院 招聘研究员</p>
+        <p class="hero-lead">Shun Okuhara研究自动谈判、多智能体系统以及基于大语言模型的决策支持。我们设计与人协作的人工智能，帮助群体做出决策，而不是替人决策。</p>
+        
+        
         <div class="hero-actions">
           <a class="button primary" href="#admissions">加入实验室</a>
           <a class="button secondary" href="#research">研究方向</a>
         </div>
-        <div class="keyword-row">
-          <span class="tag">自动谈判</span>
-          <span class="tag">多智能体系统</span>
-          <span class="tag">大语言模型决策支持</span>
-          <span class="tag">共识形成</span>
-          <span class="tag">人机协作</span>
+        
         </div>
-        </div>
-        <aside class="hero-card" aria-label="Profile photo">
-          <div class="profile-photo"><img src="img/profile-main.jpg" alt="Shun Okuhara" /></div>
-          <p class="photo-caption">Shun Okuhara, Lecturer, Graduate School of Engineering, Mie University</p>
-        </aside>
-      </div>
+        
+      <div class="balance">
+  <div class="print" aria-hidden="true"><div class="disc human">Human</div><div class="disc ai">AI</div></div>
+  <div class="control">
+    <label for="delegate">你会把多少谈判工作交给AI？</label>
+    <div class="track"><span>人主导</span><input id="delegate" type="range" min="0" max="2" value="1" aria-valuetext="AI起草协议，由人作出最终决定。" data-steps="人负责谈判并作出决定。|AI起草协议，由人作出最终决定。|AI在人的授权范围内谈判并达成协议。"><span>AI主导</span></div>
+    <output for="delegate">AI起草协议，由人作出最终决定。</output>
+  </div>
+</div></div>
     </section>
 
     <section id="about" class="about">
       <div class="wrap">
-        <div class="about-text">
+        <div class="pi"><img src="img/profile-main.jpg" alt="Shun Okuhara" /><div><p class="hero-name">奥原 俊 博士（Shun Okuhara）</p><p class="hero-affil">三重大学 工学研究科 讲师 · 名古屋大学 高等研究院 招聘研究员</p></div></div><div class="about-text">
           <h2>关于实验室</h2>
           <p>实验室由奥原俊主持，他是三重大学工学研究科讲师，并任名古屋大学高等研究院招聘研究员。他于2020年在名古屋工业大学获得工学博士学位，并曾任加拿大卡尔顿大学客座教授。</p>
           <p class="collab">经常合作的研究者包括伊藤孝行（京都大学）、Rafik Hadfi 与 Mark Klein（MIT）。本研究室也与加拿大保持研究联系。奥原俊曾在蒙特利尔由麦吉尔大学与 Mila 共同举办的研讨会上做受邀报告。此外，本研究室正在与加拿大国家研究委员会（NRC）发展研究交流，包括学生的研究访问以及奥原作为访问研究员的访问。</p>
@@ -285,7 +284,13 @@
           <div class="card"><h3>可解释、以人为本的人工智能</h3><p>让人工智能的推理保持可理解，使人始终掌握最终决策。</p></div>
         </div>
         <p class="apply-note">应用涵盖教育、医疗与高龄者支援以及 AI for Science。如果你的兴趣与之相邻，我们很乐意交流。</p>
-      </div>
+      <div class="keyword-row">
+          <span class="tag">自动谈判</span>
+          <span class="tag">多智能体系统</span>
+          <span class="tag">大语言模型决策支持</span>
+          <span class="tag">共识形成</span>
+          <span class="tag">人机协作</span>
+        </div></div>
     </section>
 
     <section id="talks">
@@ -440,5 +445,5 @@
       if (btn) { btn.href = 'mailto:' + addr; }
     })();
   </script>
-</body>
+<script src="js/balance.js"></script></body>
 </html>

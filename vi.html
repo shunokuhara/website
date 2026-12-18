@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Okuhara Laboratory | Hợp tác Người-AI, Đàm phán & Đồng thuận (Đại học Mie)</title>
-  <meta name="description" content="Okuhara Laboratory, Trường Sau đại học Kỹ thuật, Đại học Mie. Đàm phán tự động, hệ đa tác tử, hỗ trợ ra quyết định dựa trên LLM và hợp tác người-AI. Chúng tôi chào đón nghiên cứu sinh thạc sĩ và tiến sĩ quốc tế. Hỗ trợ học bổng chính phủ và bên ngoài." />
+  <title>Shun Okuhara | Hợp tác Người-AI, Đàm phán & Đồng thuận (Đại học Mie)</title>
+  <meta name="description" content="Shun Okuhara, Trường Sau đại học Kỹ thuật, Đại học Mie. Đàm phán tự động, hệ đa tác tử, hỗ trợ ra quyết định dựa trên LLM và hợp tác người-AI. Chúng tôi chào đón nghiên cứu sinh thạc sĩ và tiến sĩ quốc tế. Hỗ trợ học bổng chính phủ và bên ngoài." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600&family=Noto+Sans+Myanmar:wght@400;600&family=Noto+Sans+KR:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Khmer:wght@400;600&display=swap" rel="stylesheet" />
@@ -168,11 +168,12 @@
     .photo-fig img { width: 100%; height: 240px; object-fit: cover; }
     .photo-fig figcaption { padding: 12px 16px; font-size: 14px; color: var(--muted); }
 </style>
+<link rel="stylesheet" href="css/lab.css">
 </head>
-<body>
+<body class="international">
   <header class="site-header">
     <div class="header-inner">
-      <a class="logo" href="vi.html">Okuhara Laboratory<span>Đại học Mie, Trường Sau đại học Kỹ thuật</span></a>
+      <a class="logo" href="vi.html">Shun Okuhara<span>Mie University</span></a>
       <nav class="nav" aria-label="Primary">
         <a href="#about">Phòng thí nghiệm & Giảng viên</a>
         <a href="#research">Nghiên cứu</a>
@@ -232,7 +233,7 @@
             <li role="none"><a role="menuitem" href="km.html" lang="km" data-lang="km">ភាសាខ្មែរ</a></li>
           </ul>
       </div>
-    </div>
+    <button class="intl-toggle" aria-label="Menu" aria-expanded="false">☰</button></div>
   </header>
   <div class="mt-bar">Trang này được dịch có hỗ trợ của máy. Để có thông tin chính xác, vui lòng xem bản tiếng Anh. <a href="en.html">English</a></div>
   <main id="top">
@@ -241,31 +242,29 @@
         <div>
         <div class="eyebrow">Đại học Mie · Trường Sau đại học Kỹ thuật</div>
         <h1>Xây dựng AI giúp con người đạt được đồng thuận</h1>
-        <p class="hero-lead">Okuhara Laboratory nghiên cứu đàm phán tự động, hệ đa tác tử và hỗ trợ ra quyết định dựa trên mô hình ngôn ngữ lớn. Chúng tôi thiết kế AI làm việc cùng con người và giúp tập thể ra quyết định, thay vì quyết định thay họ.</p>
-        <p class="hero-name">Shun Okuhara, Ph.D.</p>
-        <p class="hero-affil">Giảng viên, Trường Sau đại học Kỹ thuật, Đại học Mie · Nghiên cứu viên thỉnh giảng, Institute for Advanced Research, Đại học Nagoya</p>
+        <p class="hero-lead">Shun Okuhara nghiên cứu đàm phán tự động, hệ đa tác tử và hỗ trợ ra quyết định dựa trên mô hình ngôn ngữ lớn. Chúng tôi thiết kế AI làm việc cùng con người và giúp tập thể ra quyết định, thay vì quyết định thay họ.</p>
+        
+        
         <div class="hero-actions">
           <a class="button primary" href="#admissions">Gia nhập phòng thí nghiệm</a>
           <a class="button secondary" href="#research">Chủ đề nghiên cứu</a>
         </div>
-        <div class="keyword-row">
-          <span class="tag">Đàm phán tự động</span>
-          <span class="tag">Hệ đa tác tử</span>
-          <span class="tag">Hỗ trợ quyết định bằng LLM</span>
-          <span class="tag">Xây dựng đồng thuận</span>
-          <span class="tag">Hợp tác người-AI</span>
+        
         </div>
-        </div>
-        <aside class="hero-card" aria-label="Profile photo">
-          <div class="profile-photo"><img src="img/profile-main.jpg" alt="Shun Okuhara" /></div>
-          <p class="photo-caption">Shun Okuhara, Lecturer, Graduate School of Engineering, Mie University</p>
-        </aside>
-      </div>
+        
+      <div class="balance">
+  <div class="print" aria-hidden="true"><div class="disc human">Human</div><div class="disc ai">AI</div></div>
+  <div class="control">
+    <label for="delegate">Bạn sẽ giao cho AI bao nhiêu phần việc đàm phán?</label>
+    <div class="track"><span>Con người</span><input id="delegate" type="range" min="0" max="2" value="1" aria-valuetext="AI đề xuất thỏa thuận, con người quyết định." data-steps="Con người đàm phán và quyết định.|AI đề xuất thỏa thuận, con người quyết định.|AI đàm phán và thỏa thuận trong giới hạn con người đặt ra."><span>AI</span></div>
+    <output for="delegate">AI đề xuất thỏa thuận, con người quyết định.</output>
+  </div>
+</div></div>
     </section>
 
     <section id="about" class="about">
       <div class="wrap">
-        <div class="about-text">
+        <div class="pi"><img src="img/profile-main.jpg" alt="Shun Okuhara" /><div><p class="hero-name">Shun Okuhara, Ph.D.</p><p class="hero-affil">Giảng viên, Trường Sau đại học Kỹ thuật, Đại học Mie · Nghiên cứu viên thỉnh giảng, Institute for Advanced Research, Đại học Nagoya</p></div></div><div class="about-text">
           <h2>Về phòng thí nghiệm</h2>
           <p>Phòng thí nghiệm do Shun Okuhara dẫn dắt, ông là Giảng viên tại Trường Sau đại học Kỹ thuật, Đại học Mie, và Nghiên cứu viên thỉnh giảng tại Institute for Advanced Research, Đại học Nagoya. Ông nhận bằng Tiến sĩ Kỹ thuật tại Nagoya Institute of Technology năm 2020 và từng là Giáo sư thỉnh giảng tại Đại học Carleton, Canada.</p>
           <p class="collab">Các cộng sự thường xuyên gồm Takayuki Ito (Đại học Kyoto), Rafik Hadfi và Mark Klein (MIT). Phòng thí nghiệm cũng duy trì các kết nối nghiên cứu với Canada. Shun Okuhara từng có bài giảng được mời tại một hội thảo chung với Đại học McGill và Mila ở Montreal. Ngoài ra, phòng thí nghiệm đang phát triển trao đổi nghiên cứu với Hội đồng Nghiên cứu Quốc gia Canada, bao gồm các chuyến nghiên cứu của sinh viên và thời gian lưu trú của Okuhara với tư cách nghiên cứu viên thỉnh giảng.</p>
@@ -285,7 +284,13 @@
           <div class="card"><h3>AI giải thích được, lấy con người làm trung tâm</h3><p>Các phương pháp giữ cho lập luận của AI dễ hiểu, để con người luôn nắm quyền quyết định cuối cùng.</p></div>
         </div>
         <p class="apply-note">Ứng dụng trải rộng từ giáo dục, chăm sóc sức khỏe và người cao tuổi, đến AI for Science. Nếu mối quan tâm của bạn gần với những điều này, chúng tôi rất vui được trao đổi.</p>
-      </div>
+      <div class="keyword-row">
+          <span class="tag">Đàm phán tự động</span>
+          <span class="tag">Hệ đa tác tử</span>
+          <span class="tag">Hỗ trợ quyết định bằng LLM</span>
+          <span class="tag">Xây dựng đồng thuận</span>
+          <span class="tag">Hợp tác người-AI</span>
+        </div></div>
     </section>
 
     <section id="talks">
@@ -440,5 +445,5 @@
       if (btn) { btn.href = 'mailto:' + addr; }
     })();
   </script>
-</body>
+<script src="js/balance.js"></script></body>
 </html>

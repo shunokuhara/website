@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Лаборатория Окухара | Взаимодействие человека и ИИ, переговоры и консенсус (Университет Миэ)</title>
-  <meta name="description" content="Лаборатория Окухара, Высшая инженерная школа Университета Миэ. Автоматизированные переговоры, мультиагентные системы, поддержка принятия решений на основе больших языковых моделей и сотрудничество человека и ИИ. Мы принимаем иностранных студентов магистратуры и докторантуры. Поддерживаются государственные и внешние стипендии." />
+  <title>Shun Okuhara | Взаимодействие человека и ИИ, переговоры и консенсус (Университет Миэ)</title>
+  <meta name="description" content="Shun Okuhara, Высшая инженерная школа Университета Миэ. Автоматизированные переговоры, мультиагентные системы, поддержка принятия решений на основе больших языковых моделей и сотрудничество человека и ИИ. Мы принимаем иностранных студентов магистратуры и докторантуры. Поддерживаются государственные и внешние стипендии." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600&family=Noto+Sans+Myanmar:wght@400;600&family=Noto+Sans+KR:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Khmer:wght@400;600&display=swap" rel="stylesheet" />
@@ -168,11 +168,12 @@
     .photo-fig img { width: 100%; height: 240px; object-fit: cover; }
     .photo-fig figcaption { padding: 12px 16px; font-size: 14px; color: var(--muted); }
 </style>
+<link rel="stylesheet" href="css/lab.css">
 </head>
-<body>
+<body class="international">
   <header class="site-header">
     <div class="header-inner">
-      <a class="logo" href="ru.html">Okuhara Laboratory<span>Университет Миэ, Высшая инженерная школа</span></a>
+      <a class="logo" href="ru.html">Shun Okuhara<span>Mie University</span></a>
       <nav class="nav" aria-label="Primary">
         <a href="#about">О лаборатории</a>
         <a href="#research">Исследования</a>
@@ -232,7 +233,7 @@
             <li role="none"><a role="menuitem" href="km.html" lang="km" data-lang="km">ភាសាខ្មែរ</a></li>
           </ul>
       </div>
-    </div>
+    <button class="intl-toggle" aria-label="Menu" aria-expanded="false">☰</button></div>
   </header>
 
   <main id="top">
@@ -241,31 +242,29 @@
         <div>
         <div class="eyebrow">Университет Миэ · Высшая инженерная школа</div>
         <h1>Создаём ИИ, который помогает людям достигать согласия</h1>
-        <p class="hero-lead">Лаборатория Окухара занимается автоматизированными переговорами, мультиагентными системами и поддержкой принятия решений на основе больших языковых моделей. Мы создаём ИИ, который работает рядом с людьми и помогает группам принимать решения, а не решает за них.</p>
-        <p class="hero-name">Сюн Окухара, Ph.D.</p>
-        <p class="hero-affil">Лектор, Высшая инженерная школа Университета Миэ · Приглашённый исследователь, Институт перспективных исследований Университета Нагоя</p>
+        <p class="hero-lead">Shun Okuhara занимается автоматизированными переговорами, мультиагентными системами и поддержкой принятия решений на основе больших языковых моделей. Мы создаём ИИ, который работает рядом с людьми и помогает группам принимать решения, а не решает за них.</p>
+        
+        
         <div class="hero-actions">
           <a class="button primary" href="#admissions">Присоединиться к лаборатории</a>
           <a class="button secondary" href="#research">Темы исследований</a>
         </div>
-        <div class="keyword-row">
-          <span class="tag">Автоматизированные переговоры</span>
-          <span class="tag">Мультиагентные системы</span>
-          <span class="tag">Поддержка решений на LLM</span>
-          <span class="tag">Достижение консенсуса</span>
-          <span class="tag">Сотрудничество человека и ИИ</span>
+        
         </div>
-        </div>
-        <aside class="hero-card" aria-label="Profile photo">
-          <div class="profile-photo"><img src="img/profile-main.jpg" alt="Shun Okuhara" /></div>
-          <p class="photo-caption">Shun Okuhara, Lecturer, Graduate School of Engineering, Mie University</p>
-        </aside>
-      </div>
+        
+      <div class="balance">
+  <div class="print" aria-hidden="true"><div class="disc human">Human</div><div class="disc ai">AI</div></div>
+  <div class="control">
+    <label for="delegate">Какую часть переговоров вы доверите ИИ?</label>
+    <div class="track"><span>Человек</span><input id="delegate" type="range" min="0" max="2" value="1" aria-valuetext="ИИ предлагает соглашение, человек решает." data-steps="Человек ведёт переговоры и принимает решение.|ИИ предлагает соглашение, человек решает.|ИИ ведёт переговоры и заключает соглашение в заданных человеком пределах."><span>ИИ</span></div>
+    <output for="delegate">ИИ предлагает соглашение, человек решает.</output>
+  </div>
+</div></div>
     </section>
 
     <section id="about" class="about">
       <div class="wrap">
-        <div class="about-text">
+        <div class="pi"><img src="img/profile-main.jpg" alt="Shun Okuhara" /><div><p class="hero-name">Сюн Окухара, Ph.D.</p><p class="hero-affil">Лектор, Высшая инженерная школа Университета Миэ · Приглашённый исследователь, Институт перспективных исследований Университета Нагоя</p></div></div><div class="about-text">
           <h2>О лаборатории</h2>
           <p>Лабораторией руководит Сюн Окухара, лектор Высшей инженерной школы Университета Миэ и приглашённый исследователь Института перспективных исследований Университета Нагоя. В 2020 году он получил степень Ph.D. по инженерии в Нагойском технологическом институте и был приглашённым профессором в Карлтонском университете в Канаде.</p>
           <p class="collab">Среди постоянных соавторов — Такаюки Ито (Университет Киото), Рафик Хадфи и Марк Кляйн (MIT). Лаборатория также поддерживает исследовательские связи с Канадой. Сюн Окухара выступил с приглашённым докладом на совместном семинаре с участием Университета Макгилла и института Mila в Монреале. Кроме того, лаборатория развивает научный обмен с Национальным исследовательским советом Канады, включая исследовательские визиты студентов и пребывание Окухары в качестве приглашённого исследователя.</p>
@@ -285,7 +284,13 @@
           <div class="card"><h3>Объяснимый, человекоориентированный ИИ</h3><p>Методы, которые делают рассуждения ИИ понятными, чтобы окончательное решение оставалось за человеком.</p></div>
         </div>
         <p class="apply-note">Области применения охватывают образование, здравоохранение и поддержку пожилых людей, а также AI for Science. Если ваши интересы близки к этим темам, будем рады обсудить.</p>
-      </div>
+      <div class="keyword-row">
+          <span class="tag">Автоматизированные переговоры</span>
+          <span class="tag">Мультиагентные системы</span>
+          <span class="tag">Поддержка решений на LLM</span>
+          <span class="tag">Достижение консенсуса</span>
+          <span class="tag">Сотрудничество человека и ИИ</span>
+        </div></div>
     </section>
 
     <section id="talks">
@@ -440,5 +445,5 @@
       if (btn) { btn.href = 'mailto:' + addr; }
     })();
   </script>
-</body>
+<script src="js/balance.js"></script></body>
 </html>

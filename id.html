@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Okuhara Laboratory | Kolaborasi Manusia-AI, Negosiasi & Konsensus (Universitas Mie)</title>
-  <meta name="description" content="Okuhara Laboratory, Sekolah Pascasarjana Teknik, Universitas Mie. Negosiasi otomatis, sistem multi-agen, dukungan keputusan berbasis LLM, dan kolaborasi manusia-AI. Kami menerima mahasiswa magister dan doktoral internasional. Beasiswa pemerintah dan eksternal didukung." />
+  <title>Shun Okuhara | Kolaborasi Manusia-AI, Negosiasi & Konsensus (Universitas Mie)</title>
+  <meta name="description" content="Shun Okuhara, Sekolah Pascasarjana Teknik, Universitas Mie. Negosiasi otomatis, sistem multi-agen, dukungan keputusan berbasis LLM, dan kolaborasi manusia-AI. Kami menerima mahasiswa magister dan doktoral internasional. Beasiswa pemerintah dan eksternal didukung." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600&family=Noto+Sans+Myanmar:wght@400;600&family=Noto+Sans+KR:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Khmer:wght@400;600&display=swap" rel="stylesheet" />
@@ -168,11 +168,12 @@
     .photo-fig img { width: 100%; height: 240px; object-fit: cover; }
     .photo-fig figcaption { padding: 12px 16px; font-size: 14px; color: var(--muted); }
 </style>
+<link rel="stylesheet" href="css/lab.css">
 </head>
-<body>
+<body class="international">
   <header class="site-header">
     <div class="header-inner">
-      <a class="logo" href="id.html">Okuhara Laboratory<span>Universitas Mie, Sekolah Pascasarjana Teknik</span></a>
+      <a class="logo" href="id.html">Shun Okuhara<span>Mie University</span></a>
       <nav class="nav" aria-label="Primary">
         <a href="#about">Lab & Dosen</a>
         <a href="#research">Penelitian</a>
@@ -232,7 +233,7 @@
             <li role="none"><a role="menuitem" href="km.html" lang="km" data-lang="km">ភាសាខ្មែរ</a></li>
           </ul>
       </div>
-    </div>
+    <button class="intl-toggle" aria-label="Menu" aria-expanded="false">☰</button></div>
   </header>
   <div class="mt-bar">Halaman ini adalah terjemahan dengan bantuan mesin. Untuk informasi resmi, lihat versi bahasa Inggris. <a href="en.html">English</a></div>
   <main id="top">
@@ -241,31 +242,29 @@
         <div>
         <div class="eyebrow">Universitas Mie · Sekolah Pascasarjana Teknik</div>
         <h1>Membangun AI yang membantu orang mencapai kesepakatan</h1>
-        <p class="hero-lead">Okuhara Laboratory meneliti negosiasi otomatis, sistem multi-agen, dan dukungan pengambilan keputusan berbasis LLM. Kami merancang AI yang bekerja bersama manusia dan membantu kelompok mengambil keputusan, bukan memutuskan untuk mereka.</p>
-        <p class="hero-name">Shun Okuhara, Ph.D.</p>
-        <p class="hero-affil">Dosen, Sekolah Pascasarjana Teknik, Universitas Mie · Peneliti Tamu, Institute for Advanced Research, Universitas Nagoya</p>
+        <p class="hero-lead">Shun Okuhara meneliti negosiasi otomatis, sistem multi-agen, dan dukungan pengambilan keputusan berbasis LLM. Kami merancang AI yang bekerja bersama manusia dan membantu kelompok mengambil keputusan, bukan memutuskan untuk mereka.</p>
+        
+        
         <div class="hero-actions">
           <a class="button primary" href="#admissions">Bergabung dengan lab</a>
           <a class="button secondary" href="#research">Tema penelitian</a>
         </div>
-        <div class="keyword-row">
-          <span class="tag">Negosiasi otomatis</span>
-          <span class="tag">Sistem multi-agen</span>
-          <span class="tag">Dukungan keputusan LLM</span>
-          <span class="tag">Pembentukan konsensus</span>
-          <span class="tag">Kolaborasi manusia-AI</span>
+        
         </div>
-        </div>
-        <aside class="hero-card" aria-label="Profile photo">
-          <div class="profile-photo"><img src="img/profile-main.jpg" alt="Shun Okuhara" /></div>
-          <p class="photo-caption">Shun Okuhara, Lecturer, Graduate School of Engineering, Mie University</p>
-        </aside>
-      </div>
+        
+      <div class="balance">
+  <div class="print" aria-hidden="true"><div class="disc human">Human</div><div class="disc ai">AI</div></div>
+  <div class="control">
+    <label for="delegate">Seberapa jauh Anda memercayakan negosiasi kepada AI?</label>
+    <div class="track"><span>Manusia</span><input id="delegate" type="range" min="0" max="2" value="1" aria-valuetext="AI mengusulkan kesepakatan, manusia memutuskan." data-steps="Manusia bernegosiasi dan memutuskan.|AI mengusulkan kesepakatan, manusia memutuskan.|AI bernegosiasi dan menyepakati ketentuan dalam batas yang ditetapkan manusia."><span>AI</span></div>
+    <output for="delegate">AI mengusulkan kesepakatan, manusia memutuskan.</output>
+  </div>
+</div></div>
     </section>
 
     <section id="about" class="about">
       <div class="wrap">
-        <div class="about-text">
+        <div class="pi"><img src="img/profile-main.jpg" alt="Shun Okuhara" /><div><p class="hero-name">Shun Okuhara, Ph.D.</p><p class="hero-affil">Dosen, Sekolah Pascasarjana Teknik, Universitas Mie · Peneliti Tamu, Institute for Advanced Research, Universitas Nagoya</p></div></div><div class="about-text">
           <h2>Tentang lab</h2>
           <p>Lab dipimpin oleh Shun Okuhara, Dosen di Sekolah Pascasarjana Teknik, Universitas Mie, dan Peneliti Tamu di Institute for Advanced Research, Universitas Nagoya. Ia meraih gelar Ph.D. bidang Teknik dari Nagoya Institute of Technology pada 2020 dan pernah menjadi Visiting Professor di Carleton University, Kanada.</p>
           <p class="collab">Kolaborator yang sering bekerja sama meliputi Takayuki Ito (Universitas Kyoto), Rafik Hadfi, dan Mark Klein (MIT). Lab juga menjalin hubungan riset dengan Kanada. Shun Okuhara pernah memberikan ceramah undangan pada seminar bersama yang melibatkan McGill University dan Mila di Montreal. Selain itu, lab sedang mengembangkan pertukaran riset dengan National Research Council of Canada, termasuk kunjungan riset mahasiswa dan kunjungan Okuhara sebagai peneliti tamu.</p>
@@ -285,7 +284,13 @@
           <div class="card"><h3>AI yang dapat dijelaskan dan berpusat pada manusia</h3><p>Metode yang menjaga penalaran AI tetap dapat dipahami, sehingga manusia tetap memegang keputusan akhir.</p></div>
         </div>
         <p class="apply-note">Penerapannya mencakup pendidikan, layanan kesehatan dan dukungan lansia, serta AI for Science. Jika minat Anda berdekatan, kami senang berdiskusi.</p>
-      </div>
+      <div class="keyword-row">
+          <span class="tag">Negosiasi otomatis</span>
+          <span class="tag">Sistem multi-agen</span>
+          <span class="tag">Dukungan keputusan LLM</span>
+          <span class="tag">Pembentukan konsensus</span>
+          <span class="tag">Kolaborasi manusia-AI</span>
+        </div></div>
     </section>
 
     <section id="talks">
@@ -440,5 +445,5 @@
       if (btn) { btn.href = 'mailto:' + addr; }
     })();
   </script>
-</body>
+<script src="js/balance.js"></script></body>
 </html>

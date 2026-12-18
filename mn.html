@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Окухара лаборатори | Хүн-ИИ хамтын ажиллагаа, хэлэлцээр ба зөвшилцөл (Миэ их сургууль)</title>
+  <title>Shun Okuhara | Хүн-ИИ хамтын ажиллагаа, хэлэлцээр ба зөвшилцөл (Миэ их сургууль)</title>
   <meta name="description" content="Миэ их сургуулийн Инженерийн дээд сургуулийн Окухара лаборатори. Автомат хэлэлцээр, олон агентат систем, том хэлний загварт суурилсан шийдвэр гаргалтын дэмжлэг, хүн-ИИ хамтын ажиллагаа. Бид гадаадын магистр, докторын оюутнуудыг хүлээн авдаг. Засгийн газар болон гадаад тэтгэлгийг дэмждэг." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -168,11 +168,12 @@
     .photo-fig img { width: 100%; height: 240px; object-fit: cover; }
     .photo-fig figcaption { padding: 12px 16px; font-size: 14px; color: var(--muted); }
 </style>
+<link rel="stylesheet" href="css/lab.css">
 </head>
-<body>
+<body class="international">
   <header class="site-header">
     <div class="header-inner">
-      <a class="logo" href="mn.html">Okuhara Laboratory<span>Миэ их сургууль, Инженерийн дээд сургууль</span></a>
+      <a class="logo" href="mn.html">Shun Okuhara<span>Mie University</span></a>
       <nav class="nav" aria-label="Primary">
         <a href="#about">Лаборатори</a>
         <a href="#research">Судалгаа</a>
@@ -232,7 +233,7 @@
             <li role="none"><a role="menuitem" href="km.html" lang="km" data-lang="km">ភាសាខ្មែរ</a></li>
           </ul>
       </div>
-    </div>
+    <button class="intl-toggle" aria-label="Menu" aria-expanded="false">☰</button></div>
   </header>
 
   <main id="top">
@@ -241,31 +242,29 @@
         <div>
         <div class="eyebrow">Миэ их сургууль · Инженерийн дээд сургууль</div>
         <h1>Хүмүүсийг зөвшилцөлд хүрэхэд туслах ИИ-г бүтээж байна</h1>
-        <p class="hero-lead">Окухара лаборатори нь автомат хэлэлцээр, олон агентат систем, том хэлний загварт суурилсан шийдвэр гаргалтын дэмжлэгийг судалдаг. Бид хүмүүсийн төлөө шийддэг бус, тэдэнтэй хамт ажиллаж, бүлгүүдэд шийдвэр гаргахад туслах ИИ-г зохиодог.</p>
-        <p class="hero-name">Шюн Окухара, Ph.D.</p>
-        <p class="hero-affil">Миэ их сургуулийн Инженерийн дээд сургуулийн багш · Нагоя их сургуулийн Дээд судалгааны хүрээлэнгийн урилгат судлаач</p>
+        <p class="hero-lead">Shun Okuhara нь автомат хэлэлцээр, олон агентат систем, том хэлний загварт суурилсан шийдвэр гаргалтын дэмжлэгийг судалдаг. Бид хүмүүсийн төлөө шийддэг бус, тэдэнтэй хамт ажиллаж, бүлгүүдэд шийдвэр гаргахад туслах ИИ-г зохиодог.</p>
+        
+        
         <div class="hero-actions">
           <a class="button primary" href="#admissions">Лабораторид нэгдэх</a>
           <a class="button secondary" href="#research">Судалгааны чиглэл</a>
         </div>
-        <div class="keyword-row">
-          <span class="tag">Автомат хэлэлцээр</span>
-          <span class="tag">Олон агентат систем</span>
-          <span class="tag">LLM шийдвэрийн дэмжлэг</span>
-          <span class="tag">Зөвшилцөлд хүрэх</span>
-          <span class="tag">Хүн-ИИ хамтын ажиллагаа</span>
+        
         </div>
-        </div>
-        <aside class="hero-card" aria-label="Profile photo">
-          <div class="profile-photo"><img src="img/profile-main.jpg" alt="Shun Okuhara" /></div>
-          <p class="photo-caption">Shun Okuhara, Lecturer, Graduate School of Engineering, Mie University</p>
-        </aside>
-      </div>
+        
+      <div class="balance">
+  <div class="print" aria-hidden="true"><div class="disc human">Human</div><div class="disc ai">AI</div></div>
+  <div class="control">
+    <label for="delegate">Хэлэлцээг хиймэл оюунд хэр зэрэг даатгах вэ?</label>
+    <div class="track"><span>Хүн</span><input id="delegate" type="range" min="0" max="2" value="1" aria-valuetext="Хиймэл оюун санал боловсруулж, хүн шийднэ." data-steps="Хүн хэлэлцэж, шийдвэр гаргана.|Хиймэл оюун санал боловсруулж, хүн шийднэ.|Хиймэл оюун хүний тогтоосон хүрээнд хэлэлцэж, тохиролцоно."><span>Хиймэл оюун</span></div>
+    <output for="delegate">Хиймэл оюун санал боловсруулж, хүн шийднэ.</output>
+  </div>
+</div></div>
     </section>
 
     <section id="about" class="about">
       <div class="wrap">
-        <div class="about-text">
+        <div class="pi"><img src="img/profile-main.jpg" alt="Shun Okuhara" /><div><p class="hero-name">Шюн Окухара, Ph.D.</p><p class="hero-affil">Миэ их сургуулийн Инженерийн дээд сургуулийн багш · Нагоя их сургуулийн Дээд судалгааны хүрээлэнгийн урилгат судлаач</p></div></div><div class="about-text">
           <h2>Лабораторийн тухай</h2>
           <p>Лабораторийг Миэ их сургуулийн Инженерийн дээд сургуулийн багш, Нагоя их сургуулийн Дээд судалгааны хүрээлэнгийн урилгат судлаач Шюн Окухара удирддаг. Тэрээр 2020 онд Нагояагийн технологийн дээд сургуульд инженерийн чиглэлээр Ph.D. зэрэг хамгаалж, Канадын Карлтон их сургуульд урилгат профессороор ажиллаж байсан.</p>
           <p class="collab">Байнгын хамтран зохиогчдод Такаюки Ито (Киото их сургууль), Рафик Хадфи, Марк Кляйн (MIT) багтдаг. Лаборатори нь Канадтай судалгааны холбоо тогтоосон. Шюн Окухара Монреаль дахь Макгилл их сургууль, Mila хамтран зохион байгуулсан семинарт урилгаар илтгэл тавьсан. Түүнчлэн лаборатори нь Канадын Үндэсний судалгааны зөвлөлтэй судалгааны солилцоог хөгжүүлж байгаа бөгөөд үүнд оюутнуудын судалгааны айлчлал, Окухарагийн урилгат судлаачаар ажилласан хугацаа багтана.</p>
@@ -285,7 +284,13 @@
           <div class="card"><h3>Тайлбарлаж болох, хүн төвтэй ИИ</h3><p>ИИ-ийн дүгнэлтийг ойлгомжтой байлгаж, эцсийн шийдвэрийг хүн өөрөө хяналтандаа байлгах аргууд.</p></div>
         </div>
         <p class="apply-note">Хэрэглээ нь боловсрол, эрүүл мэнд, ахмадын дэмжлэг, мөн AI for Science хүртэл хамардаг. Таны сонирхол эдгээртэй ойролцоо бол ярилцахад баяртай байх болно.</p>
-      </div>
+      <div class="keyword-row">
+          <span class="tag">Автомат хэлэлцээр</span>
+          <span class="tag">Олон агентат систем</span>
+          <span class="tag">LLM шийдвэрийн дэмжлэг</span>
+          <span class="tag">Зөвшилцөлд хүрэх</span>
+          <span class="tag">Хүн-ИИ хамтын ажиллагаа</span>
+        </div></div>
     </section>
 
     <section id="talks">
@@ -440,5 +445,5 @@
       if (btn) { btn.href = 'mailto:' + addr; }
     })();
   </script>
-</body>
+<script src="js/balance.js"></script></body>
 </html>
