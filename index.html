@@ -4,6 +4,7 @@
   <script>
   (function () {
     try {
+      if (location.hash === '#invite') return;
       var supported = { en:'en.html', zh:'zh.html', id:'id.html', th:'th.html', vi:'vi.html', my:'my.html', ru:'ru.html', mn:'mn.html', es:'es.html', fr:'fr.html', ko:'ko.html', ne:'ne.html', 'zh-Hant':'zh-tw.html', uz:'uz.html', km:'km.html' };
       var saved = localStorage.getItem('preferredLang');
       if (saved === 'ja') return;
@@ -183,7 +184,7 @@
     .lang-menu a:hover { background: var(--light-blue); color: var(--navy); }
     .lang-menu a[aria-current="true"] { font-weight: 700; color: var(--navy); background: var(--gray); }
   </style>
-<link rel="stylesheet" href="css/lab.css">
+<link rel="stylesheet" href="css/lab.css?v=3">
 </head>
 <body>
   <header class="site-header">
@@ -531,5 +532,5 @@
     syncLang(); window.addEventListener('resize', syncLang);
     document.querySelectorAll('.lang-menu a[data-lang]').forEach(function (a){ a.addEventListener('click', function(){ try{ localStorage.setItem('preferredLang', a.getAttribute('data-lang')); }catch(err){} }); });
   </script>
-<script src="js/balance.js"></script></body>
+<script src="js/balance.js?v=3"></script></body>
 </html>
